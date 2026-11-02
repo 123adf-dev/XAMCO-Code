@@ -115,11 +115,11 @@ XAMCO-Code/
 
 相关正式评价涉及GPT-5.5、Qwen3.8-Max、DeepSeek-V4-Pro和Gemini 3.8 Flash。
 
-### 3.5 数据与模型文件
+### 3.5 数据与模型说明文件
 
-`data(input&output)/`按照研究任务组织输入数据、处理中间文件、模型输出及评价结果。相关数据说明见对应子目录中的`readme.md`。
+`data(input&output)/` 按照研究任务组织输入数据、处理中间文件、模型输出及评价结果。相关数据说明见对应子目录中的 `README.md` 文件。
 
-`model/`包含检索和语义相似度评价所使用的Embedding模型文件，主要包括：
+`model/` 存放检索与语义相似度评价所使用的 Embedding 模型说明文档，包括：
 
 - Qwen3-Embedding-8B
 - multilingual-e5-large
@@ -127,7 +127,7 @@ XAMCO-Code/
 - bge-large-zh-v1.5
 - bge-m3
 
-具体模型使用情况以各脚本中的配置为准。
+该目录仅提供模型说明文档，不包含模型权重文件。模型的具体调用与配置以各脚本中的设置为准。模型权重需根据对应说明文档获取。
 
 ## 4. 运行环境
 
