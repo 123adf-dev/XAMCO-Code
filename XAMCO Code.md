@@ -38,19 +38,28 @@ Teng, Zhaohang (2026). XAMCO Dataset v1.0. figshare. Dataset. https://doi.org/10
 ## 3. 代码目录与功能
 
 ```text
-XAMCO Code/
+XAMCO-Code/
+│
+├── README.md
+├── XAMCO Code.md
+├── .gitignore
 │
 ├── 模型填补/
 │   ├── 证候/
 │   └── 治则治法/
 │
 ├── 模型填补验证/
-│   ├── 证候填补与评价
-│   ├── 治则填补与评价/
-│   └── 治法填补与评价/
+│   ├── 证候填补与评价/
+│   └── 治则治法/
+│       ├── 治则/
+│       ├── 治法/
+│       └── 中医评价/
 │
 ├── 病因病机填补/
+│   └── 病因病机推理、检索及评价程序
+│
 ├── 病因病机填补分析/
+│   └── 专家评分、一致性及仲裁分析程序
 │
 ├── build_data/
 │   ├── XAMCO_Instruction_Dataset/
@@ -64,8 +73,17 @@ XAMCO Code/
 ├── 文档处理/
 │
 ├── model/
+│   ├── bge-large-zh-v1.5-README.md
+│   ├── bge-m3-README.md
+│   ├── multilingual-e5-large-README.md
+│   ├── Qwen3-Embedding-8B-README.md
+│   └── text2vec-large-chinese-main-README.md
 │
 ├── data(input&output)/
+│   ├── 治则治法/
+│   ├── 中医证侯/
+│   ├── 新安医学结构化数据集/
+│   └── XAMCO本体约束知识图谱数据集/
 │
 └── environment/
     └── environment-linux.yml

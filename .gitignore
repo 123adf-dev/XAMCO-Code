@@ -9,10 +9,11 @@ venv/
 env/
 
 # IDE settings
-.idea/
+/.idea/
 
-# Large model files: upload separately through GitHub Releases
-/model/
+# Model weights (keep Markdown documentation)
+/model/*
+!/model/*.md
 
 # Credentials
 .env
@@ -20,9 +21,6 @@ env/
 !.env.example
 *.pem
 *.key
-
-# Gold evaluation keys
-**/06_Gold评分密钥不得提交模型/
 
 # Logs
 *.log
