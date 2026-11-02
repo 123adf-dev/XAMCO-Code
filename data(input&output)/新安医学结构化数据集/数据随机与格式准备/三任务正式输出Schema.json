@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "001 T01/T02/T03/T08 正式输出 Schema",
+  "schema_source": "JSON 模板",
+  "global_rules": {
+    "output_format": "仅输出一个 JSON object；禁止 Markdown 代码围栏、前后解释和额外文本",
+    "all_values": "所有叶子字段必须为非空字符串",
+    "missing_value": "普通必需字符串字段缺失或无依据时使用“未记录”，不得使用 null 或空字符串；T08 的“朝代”为条件字段，仅在输入有明确依据时添加，否则省略",
+    "extra_fields": "禁止出现 Schema 未定义的字段；T08 仅允许“医家+出处”或“医家+出处+朝代”两种键集合",
+    "ground_truth_policy": "Ground Truth 仅用于离线结构兼容性审计与后续评价，不进入 API 输入",
+    "field_order": "模型通过结构校验后，正式保存时按 x-field-order 规范化序列化；JSON 对象键顺序本身不改变其语义"
+  },
+  "tasks": {
+    "T02": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "T02 临床表现信息抽取正式输出 Schema",
+      "type": "object",
+      "properties": {
+        "临床表现信息": {
+          "type": "object",
+          "properties": {
+            "症状": {
+              "type": "string",
+              "minLength": 1,
+              "description": "症状；无相关记录时填“未记录”。"
+            },
+            "舌象": {
+              "type": "string",
+              "minLength": 1,
+              "description": "舌象；无相关记录时填“未记录”。"
+            },
+            "脉象": {
+              "type": "string",
+              "minLength": 1,
+              "description": "脉象；无相关记录时填“未记录”。"
+            }
+          },
+          "required": [
+            "症状",
+            "舌象",
+            "脉象"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "临床表现信息"
+      ],
+      "additionalProperties": false,
+      "x-field-order": [
+        "临床表现信息"
+      ]
+    },
+    "T03": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "T03 疾病识别正式输出 Schema",
+      "type": "object",
+      "properties": {
+        "疾病": {
+          "type": "string",
+          "minLength": 1,
+          "description": "疾病名称；多个名称使用英文半角逗号分隔且不加空格，例如“伤食,滞食”；不应据此虚构疾病。无依据时填“未记录”。"
+        }
+      },
+      "required": [
+        "疾病"
+      ],
+      "additionalProperties": false,
+      "x-field-order": [
+        "疾病"
+      ]
+    },
+    "T08": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "T08 医案溯源识别正式输出 Schema（朝代按来源条件出现）",
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "医家": {
+              "type": "string",
+              "minLength": 1,
+              "description": "医家姓名；无依据时填“未记录”。"
+            },
+            "出处": {
+              "type": "string",
+              "minLength": 1,
+              "description": "医案直接出处；无依据时填“未记录”。不得用医家相关书目替代医案直接出处。"
+            }
+          },
+          "required": [
+            "医家",
+            "出处"
+          ],
+          "additionalProperties": false,
+          "x-field-order": [
+            "医家",
+            "出处"
+          ],
+          "description": "输入中没有明确且可靠的朝代信息时，使用此两字段结构。"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "医家": {
+              "type": "string",
+              "minLength": 1,
+              "description": "医家姓名；无依据时填“未记录”。"
+            },
+            "出处": {
+              "type": "string",
+              "minLength": 1,
+              "description": "医案直接出处；无依据时填“未记录”。不得用医家相关书目替代医案直接出处。"
+            },
+            "朝代": {
+              "type": "string",
+              "minLength": 1,
+              "description": "仅在输入中有明确且可靠依据时填写，例如“清代”；不得仅凭医家姓名或出处猜测。"
+            }
+          },
+          "required": [
+            "医家",
+            "出处",
+            "朝代"
+          ],
+          "additionalProperties": false,
+          "x-field-order": [
+            "医家",
+            "出处",
+            "朝代"
+          ],
+          "description": "输入中存在明确且可靠的朝代信息时，使用此三字段结构。"
+        }
+      ],
+      "x-dynasty-rule": "朝代不是恒定字段：只有输入信息有明确且可靠依据时才追加“朝代”；无此依据时省略“朝代”字段。T08 只允许上述两种键集合，其他额外字段均禁止。",
+      "x-allowed-key-sets": [
+        [
+          "医家",
+          "出处"
+        ],
+        [
+          "医家",
+          "出处",
+          "朝代"
+        ]
+      ]
+    }
+  }
+}

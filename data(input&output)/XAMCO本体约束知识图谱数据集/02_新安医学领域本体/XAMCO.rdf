@@ -1,0 +1,834 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#"
+     xml:base="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:XAMCO="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO">
+        <rdfs:comment>用于描述和组织新安医学古籍医案相关知识实体及其语义关系的领域本体。</rdfs:comment>
+        <rdfs:label xml:lang="en">XAMCO</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">新安医学古籍医案本体</rdfs:label>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseID -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseID"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseTitle -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseTitle"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasAbbreviation -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasAbbreviation"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasDisease -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasDisease"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasEtiologyPathogenesis -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasEtiologyPathogenesis"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasHerbComponent -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasHerbComponent"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPhysician -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPhysician"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPrescription -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPrescription"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSourceBook -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSourceBook"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSymptom -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSymptom"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSyndrome -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSyndrome"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticMethod -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticMethod"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticPrinciple -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticPrinciple"/>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalText -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalText"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasAssociatedSourceBook -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasAssociatedSourceBook">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnPhysician（医家）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnSourceBook（医籍出处）"/>
+        <rdfs:comment>用于表示新安医学相关医家与其相关医籍文献之间的关联关系，用于描述医家与医学文献来源之间的关联信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasAssociatedSourceBook</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">相关医籍</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasDisease（对应疾病） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasDisease（对应疾病）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease（疾病）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与所对应疾病概念之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">对应疾病</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasEtiologyPathogenesis（病因病机） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasEtiologyPathogenesis（病因病机）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#EtiologyPathogenesis（病因病机）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与其中记录的病因病机信息之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasEtiologyPathogenesis</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">病因病机</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasHerbComponent（组成药物） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasHerbComponent（组成药物）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Prescription（处方）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Herb（药物）"/>
+        <rdfs:comment>用于表示处方与其所包含药物之间的组成关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasHerbComponent</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">组成药物</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPhysician（所属医家） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPhysician（所属医家）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnPhysician（医家）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与相关医家之间的所属关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasPhysician</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">所属医家</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPrescription（处方） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPrescription（处方）">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Prescription（处方）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与其中记录的处方之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasPrescription</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">处方</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPulseManifestation（脉象表现） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPulseManifestation（脉象表现）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PulseManifestation（脉象）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与相关脉象表现之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasPulseManifestation</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">脉象表现</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSymptom（症状表现） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSymptom（症状表现）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Symptom（症状）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与患者症状表现之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasSymptom</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">症状表现</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSyndrome（对应证候） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSyndrome（对应证候）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Syndrome（证候）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与其所记录或归纳的证候概念之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasSyndrome</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">对应证候</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticMethod（治法） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticMethod（治法）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticMethod（治法）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与依据疾病、症状及原始医案信息归纳形成的治法概念之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasTherapeuticMethod</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治法</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticPrinciple（治则） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticPrinciple（治则）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticPrinciple（治则）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与依据疾病、症状及原始医案信息归纳形成的治则概念之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasTherapeuticPrinciple</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治则</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTongueManifestation（舌象表现） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTongueManifestation（舌象表现）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TongueManifestation（舌象）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与相关舌象表现之间的关联关系。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasTongueManifestation</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">舌象表现</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSourceBook（来源医籍/出处） -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSourceBook（来源医籍/出处）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnSourceBook（医籍出处）"/>
+        <rdfs:comment>用于表示新安医学古籍医案与其医籍出处之间的关联关系，用于描述医案所属的医籍文献信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">hasSourceBook</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医籍出处</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#bookName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#bookName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnSourceBook（医籍出处）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案来源医籍的名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">bookName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医籍名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseID（医案编号） -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseID（医案编号）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案的唯一编号信息，用于标识和区分不同医案实例。</rdfs:comment>
+        <rdfs:label xml:lang="en">caseID</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医案编号</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseTitle（医案名称） -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#caseTitle（医案名称）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案原有的名称信息，用于记录具体医案的名称。</rdfs:comment>
+        <rdfs:label xml:lang="en">caseTitle</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医案名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#diseaseName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#diseaseName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease（疾病）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示疾病实体对应的名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">diseaseName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">疾病名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#etiologyPathogenesisName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#etiologyPathogenesisName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#EtiologyPathogenesis（病因病机）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示病因病机实体对应的具体病因因素及病理机制描述信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">etiologyPathogenesisName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">病因病机名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#herbName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#herbName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Herb（药物）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案处方中药物实体对应的名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">herbName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">药物名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalSyndrome -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalSyndrome">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于保存新安医学古籍医案中原始记录的证候表达信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">originalSyndrome</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">原始证候</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalText（医案原文） -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalText（医案原文）">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案的原始文本内容，用于保存医案的原始记录信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">originalText</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医案原文</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalTherapeuticPrincipleAndMethod -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#originalTherapeuticPrincipleAndMethod">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于保存新安医学古籍医案中原始记录的治疗原则与治疗方法表达信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">originalTherapeuticPrincipleAndMethod</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">原始治则治法</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#physicianName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#physicianName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnPhysician（医家）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案中医家实体对应的姓名信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">physicianName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医家姓名</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#prescriptionName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#prescriptionName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Prescription（处方）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案中记录的处方名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">prescriptionName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">处方名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#symptomName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#symptomName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Symptom（症状）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案中症状实体对应的名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">symptomName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">症状名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#syndromeName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#syndromeName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Syndrome（证候）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示新安医学古籍医案中证候实体对应的名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">syndromeName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">证候名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#therapeuticMethodName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#therapeuticMethodName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticMethod（治法）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示治法实体对应的具体治疗方法名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">therapeuticMethodName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治法名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#therapeuticPrincipleName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#therapeuticPrincipleName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticPrinciple（治则）"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>用于表示治则实体对应的治疗原则名称信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">therapeuticPrincipleName</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治则名称</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#AsthmaDisease（哮喘病） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#AsthmaDisease（哮喘病）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <hasAbbreviation xml:lang="zh-cn">哮喘</hasAbbreviation>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，哮喘为肺系疾病相关概念。因先天不足，或久病肺、脾、肾三脏虚损，致使宿痰留伏体内，或由外邪引动，痰阻气道所致。临床以发作性咳喘、气促，胸廓胀满，端坐呼吸，喉中哮鸣有声，甚则喘息不得平卧等为特征的肺系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">AsthmaDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">哮喘病</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#BibliographicEntity（文献实体） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#BibliographicEntity（文献实体）">
+        <rdfs:comment>用于表示与新安医学古籍医案相关的文献资源知识实体。</rdfs:comment>
+        <rdfs:label xml:lang="en">BibliographicEntity</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">文献实体</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#CerealConsumptiveDisease（谷劳） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#CerealConsumptiveDisease（谷劳）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease（脾病）"/>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，谷劳为脾系疾病相关概念。因脾胃虚弱，谷气不能传化所致。临床以食后困倦，饱食则欲卧，肢体重着，或伴见腹满、善饥、不食等为特征的脾系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">CerealConsumptiveDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">谷劳</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity（临床实体） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity（临床实体）">
+        <rdfs:comment>用于表示新安医学古籍医案中与临床表现及疾病相关的知识实体，包括疾病、症状、舌象和脉象等概念。</rdfs:comment>
+        <rdfs:label xml:lang="en">ClinicalEntity</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">临床实体</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Cough（咳嗽） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Cough（咳嗽）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <hasAbbreviation xml:lang="zh-cn">咳逆</hasAbbreviation>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，咳嗽为肺系相关临床概念。临床以从肺经喉发出“咳、咳”有声为特征的临床表现。多因六淫外邪袭肺，或有害气体刺激，痰饮停肺，气阴亏虚等致使肺失清肃，肺气上逆所致。常见于外感病、肺系病，以及其他脏腑疾病影响到肺的疾病。</rdfs:comment>
+        <rdfs:label xml:lang="en">Cough</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">咳嗽</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#DialecticalEntity（辨证实体） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#DialecticalEntity（辨证实体）">
+        <rdfs:comment>用于表示新安医学古籍医案中与辨证分析相关的知识实体，包括证候和病因病机等概念，用于组织医案中的辨证知识信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">DialecticalEntity</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">辨证实体</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease（疾病） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease（疾病）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity（临床实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中记录的疾病相关概念，用于组织医案中的疾病知识信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">Disease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">疾病</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Epigastralgia（胃痛） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Epigastralgia（胃痛）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease（脾病）"/>
+        <hasAbbreviation xml:lang="zh-cn">胃脘痛/脘痛</hasAbbreviation>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，胃痛为脾胃相关临床概念。临床以自觉剑突下的上腹部疼痛，或切按则痛等为特征的临床表现。多因寒热侵扰，或饮食失调，阴阳气血不足，气滞血瘀等，使胃失和降所致。常见于胃部病变及肠、胰、胆、肝、脾的病变，亦可见于厥心痛等。</rdfs:comment>
+        <rdfs:label xml:lang="en">Epigastralgia</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">胃痛</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#EtiologyPathogenesis（病因病机） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#EtiologyPathogenesis（病因病机）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#DialecticalEntity（辨证实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中与辨证分析相关的病因病机知识实体，描述疾病发生发展过程中相关病因因素及病理变化机制，用于组织医案中的病因病机信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">EtiologyPathogenesis</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">病因病机</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#FoodDamageDisease（伤食病） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#FoodDamageDisease（伤食病）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease（脾病）"/>
+        <hasAbbreviation xml:lang="zh-cn">伤食</hasAbbreviation>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，伤食为脾系疾病相关概念。因暴饮暴食，损伤脾胃，或因宿食未化，感受风寒，食积胃肠，运化不及所致。临床以恶心、厌食，嗳腐吐馊，脘痞、腹胀等为特征的急性脾系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">FoodDamageDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">伤食病</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Herb（药物） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Herb（药物）">
+        <rdfs:comment>用于表示新安医学古籍医案处方中所包含的药物实体，用于组织医案中的药物组成信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">Herb</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">药物</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#HungerHernia（饥疝） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#HungerHernia（饥疝）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease（脾病）"/>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，饥疝为脾系疾病相关概念。因禀赋阳虚，或过食寒凉生冷，寒气客于足阳明、手少阴之络所致。临床以食后即饥，饥则胃痛，得食或温稍缓等为特征的脾系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">HungerHernia</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">饥疝</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungAbscess（肺痈） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungAbscess（肺痈）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，肺痈为肺系疾病相关概念。因热毒壅肺，使肺叶生疮，血败肉腐，形成痈脓所致。临床以骤然发热，咳嗽，胸痛，咯腥臭脓血痰等为特征的急性肺系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">LungAbscess</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">肺痈</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease（疾病）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中属于肺系疾病范畴的疾病分类概念，用于组织肺系相关疾病知识。</rdfs:comment>
+        <rdfs:label xml:lang="en">LungDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">肺病</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDistension（肺胀） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDistension（肺胀）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，肺胀为肺系疾病相关概念。因肺咳、哮病久治不愈，肺气壅滞，久胀不敛，肺叶充胸胀廓所致。临床以胸廓膨胀，憋闷喘息，咳嗽、痰多，动辄气促，面色晦暗，唇舌紫绀，甚或喘脱，咯血，神昏等为特征的慢性肺系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">LungDistension</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">肺胀</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungHeatDisease（肺瘅） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungHeatDisease（肺瘅）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <hasAbbreviation xml:lang="zh-cn">肺热病</hasAbbreviation>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，肺瘅为肺系疾病相关概念。因邪热入肺，或脏腑瘅热及肺，痰热壅肺，肺失清肃所致。临床以咳嗽，痰黄而稠，或痰中夹血，口渴，可伴见潮热、寒热，胸胁肋痛，大便秘结，小便黄等为特征的肺系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">LungHeatDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">肺瘅</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungImpediment（肺痹） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungImpediment（肺痹）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，肺痹为肺系疾病相关概念。因风寒痰湿等邪蕴肺，或肺胀、肺痿等久病伤肺，肺中虚冷，痰瘀互结，痹阻肺络所致。临床以喘促憋闷，胸膈胀满，动辄尤甚，干咳、少痰，痰白泡沫，面色黯黑，口唇紫绀，可伴见呕吐，胸高、胁胀，甚则呼吸困难，浮肿，心悸等为特征的持续进行性肺系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">LungImpediment</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">肺痹</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungWilting（肺痿） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungWilting（肺痿）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease（肺病）"/>
+        <rdfs:comment>参考GB/T 16751.1-2023相关术语，肺痿为肺系疾病相关概念。因咳喘日久不愈，肺气受损，津液耗伤，使肺叶枯萎或痿弱不用所致。临床以气短，咯吐浊唾涎沫等为特征的慢性肺系病。</rdfs:comment>
+        <rdfs:label xml:lang="en">LungWilting</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">肺痿</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#MedicalCaseEntity（医案实体） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#MedicalCaseEntity（医案实体）">
+        <rdfs:comment>用于表示医学案例相关的知识实体，是XAMCO本体中用于组织医案信息的基础概念类。</rdfs:comment>
+        <rdfs:label xml:lang="en">MedicalCaseEntity</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医案实体</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PersonEntity（人物实体） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PersonEntity（人物实体）">
+        <rdfs:comment>用于表示新安医学古籍医案相关人物信息的基础知识实体。</rdfs:comment>
+        <rdfs:label xml:lang="en">PersonEntity</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">人物实体</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Prescription（处方） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Prescription（处方）">
+        <rdfs:comment>用于表示新安医学古籍医案中记录的处方实体，用于组织医案中的处方信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">Prescription</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">处方</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PulseManifestation（脉象） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PulseManifestation（脉象）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity（临床实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中记录的脉象表现实体。</rdfs:comment>
+        <rdfs:label xml:lang="en">PulseManifestation</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">脉象</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease（脾病） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease（脾病）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease（疾病）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中属于脾系疾病范畴的疾病分类概念，用于组织脾系相关疾病知识。</rdfs:comment>
+        <rdfs:label xml:lang="en">SpleenDisease</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">脾病</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Symptom（症状） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Symptom（症状）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity（临床实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中患者所表现出的症状实体。</rdfs:comment>
+        <rdfs:label xml:lang="en">Symptom</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">症状</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Syndrome（证候） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Syndrome（证候）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#DialecticalEntity（辨证实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中根据症状、舌象、脉象及相关辨证信息归纳形成的证候概念，用于组织医案中的辨证结果信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">Syndrome</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">证候</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticEntity（治疗实体） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticEntity（治疗实体）">
+        <rdfs:comment>用于表示新安医学古籍医案中与治疗相关的知识实体，包括治则和治法等概念，用于组织医案中的治疗相关知识信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">TherapeuticEntity</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治疗实体</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticMethod（治法） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticMethod（治法）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticEntity（治疗实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中依据疾病、症状及原始医案信息归纳形成的具体治疗方法概念，用于组织医案中的治法知识信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">TherapeuticMethod</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治法</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticPrinciple（治则） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticPrinciple（治则）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticEntity（治疗实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中依据疾病、症状及原始医案信息归纳形成的治疗原则概念，用于组织医案中的治则知识信息。</rdfs:comment>
+        <rdfs:label xml:lang="en">TherapeuticPrinciple</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">治则</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TongueManifestation（舌象） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TongueManifestation（舌象）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity（临床实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中记录的舌象表现实体。</rdfs:comment>
+        <rdfs:label xml:lang="en">TongueManifestation</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">舌象</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase（新安医学古籍医案）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#MedicalCaseEntity（医案实体）"/>
+        <rdfs:comment>用于表示新安医学古籍中的医案实体，是XAMCO本体中的核心知识组织对象，用于关联医家、医籍、疾病、症状、证候、治则治法及处方等领域知识。</rdfs:comment>
+        <rdfs:label xml:lang="en">XinAnMedicalCase</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">新安医学古籍医案</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnPhysician（医家） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnPhysician（医家）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PersonEntity（人物实体）"/>
+        <rdfs:comment>用于表示新安医学古籍医案中的医家人物实体。</rdfs:comment>
+        <rdfs:label xml:lang="en">XinAnPhysician</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">新安医家</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnSourceBook（医籍出处） -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnSourceBook（医籍出处）">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#BibliographicEntity（文献实体）"/>
+        <rdfs:comment>表示新安医学古籍医案来源的文献实体，用于描述医案所属的医籍文献信息，如《临证指南医案》等。</rdfs:comment>
+        <rdfs:label xml:lang="en">XinAnSourceBook</rdfs:label>
+        <rdfs:label xml:lang="zh-cn">医籍出处</rdfs:label>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

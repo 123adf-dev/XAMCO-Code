@@ -1,0 +1,27 @@
+{
+  "purpose": "Validation 技术预实验；检查可解析性、实体 ID 引用完整性、是否截断及评分管线，不作正式性能结论。",
+  "selected_samples": [
+    {
+      "sample_id": "XAMCO-KG-4-4-7a",
+      "case_id": "4-4-7a",
+      "gold_triple_count_used_only_for_validation_sampling": 16
+    },
+    {
+      "sample_id": "XAMCO-KG-4-1-395a",
+      "case_id": "4-1-395a",
+      "gold_triple_count_used_only_for_validation_sampling": 25
+    },
+    {
+      "sample_id": "XAMCO-KG-4-1-358a",
+      "case_id": "4-1-358a",
+      "gold_triple_count_used_only_for_validation_sampling": 44
+    }
+  ],
+  "expected_api_calls": 9,
+  "conditions": [
+    "C0_VOCABULARY",
+    "C1_FLAT_SCHEMA",
+    "C2_HIERARCHICAL_SCHEMA"
+  ],
+  "note": "提示词与正式 Test 均在当前固定版本中生成；如根据 Validation 修改提示词，必须新建实验版本。Test 不能用于调参。"
+}

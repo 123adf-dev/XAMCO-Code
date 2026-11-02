@@ -1,0 +1,43 @@
+{
+  "pipeline_version": "xamco_oskcg_v4_experiment_pipeline_v3_provider_default_16k_last",
+  "created_at": "2026-10-13T12:09:08+08:00",
+  "status": "PASS_NO_API_CALLS_MADE",
+  "validation_cases": 31,
+  "test_cases": 63,
+  "class_count": 32,
+  "owl_object_property_count": 13,
+  "target_relation_count": 12,
+  "target_relations": [
+    "hasDisease",
+    "hasEtiologyPathogenesis",
+    "hasHerbComponent",
+    "hasPhysician",
+    "hasPrescription",
+    "hasPulseManifestation",
+    "hasSourceBook",
+    "hasSymptom",
+    "hasSyndrome",
+    "hasTherapeuticMethod",
+    "hasTherapeuticPrinciple",
+    "hasTongueManifestation"
+  ],
+  "validation_canary_ids": [
+    "XAMCO-KG-4-4-7a",
+    "XAMCO-KG-4-1-395a",
+    "XAMCO-KG-4-1-358a"
+  ],
+  "prompt_hashes": {
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Qwen3.8-Max_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/validation_C0_VOCABULARY.jsonl": "af145626278c8e7ccf0b496deab56f2424ee38c423863e6299fd31a3db3c62e9",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Qwen3.8-Max_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/validation_C1_FLAT_SCHEMA.jsonl": "53a8b173e5de02507b5a720d89b2221bc9096e62a2978b5206e8a25877b72eb3",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Qwen3.8-Max_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/validation_C2_HIERARCHICAL_SCHEMA.jsonl": "659d7162c98e3798f65c0f1f4aa634c699479d998a01123a4fae7169a4dc84e6",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Qwen3.8-Max_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/test_C0_VOCABULARY.jsonl": "638cd66b3f578adbd755fda5b6faa581a59bf6d2f6655989dbf1144dcc58e3cb",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Qwen3.8-Max_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/test_C1_FLAT_SCHEMA.jsonl": "fc980b1e105afa8ba0b81d027db807ee14d21330d67ccfe5cb922308200b0093",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Qwen3.8-Max_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/test_C2_HIERARCHICAL_SCHEMA.jsonl": "eea87f335f7dd43692623a212f95483211e1cad1a1bf7c39a6dc816f7be12201"
+  },
+  "input_gold_ids_match": true,
+  "validation_test_disjoint": true,
+  "gold_keys_not_added_to_prompt_records": true,
+  "thinking_mode": "provider_default",
+  "max_completion_tokens": 16384,
+  "next_step": "运行 --mode pilot；完成后运行 --mode score-pilot。只有 pilot_gate_pass=true 才可运行 --mode full-test。"
+}

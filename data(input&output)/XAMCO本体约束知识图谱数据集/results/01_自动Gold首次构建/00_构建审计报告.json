@@ -1,0 +1,1280 @@
+{
+  "project": "XAMCO 本体 Schema 约束的新安医学古籍医案知识图谱构建基准",
+  "version": "V4_auto_gold_with_provenance_tiers_build_1",
+  "status": "AUTO_GOLD_BUILT_WITH_PROVENANCE_TIERS",
+  "generated_at": "2026-10-12T15:53:47+08:00",
+  "inputs": {
+    "owl": "H:\\LAB\\out-data\\out(文档处理)\\XAMCO_complete_v2.owl",
+    "owl_sha256": "96974d2b8f34da1960cea69ef3c04084d72487de75a83beb6f8e09a600a2f4a0",
+    "owl_triples": 14850,
+    "abox_json": "H:\\LAB\\out-data\\out(文档处理)\\04_XAMCO_instance_case_specific_v5.json",
+    "abox_json_sha256": "bb4247c1b7fcb7183fad1a8f0a9e1262ac713638de9cf63c2ee8611f4f705410",
+    "excel": "H:\\LAB\\pri-data\\primiary data\\pri_data.xlsx",
+    "excel_sha256": "2d4ab6ef9b9990e1106287dec6bdc872c7a4a98f4d0bd64cb4a79f2fda97396c",
+    "excel_sheet": "001"
+  },
+  "schema": {
+    "class_count": 32,
+    "class_hierarchy": {
+      "root": "owl:Thing",
+      "node_count_including_root": 33,
+      "xamco_named_class_count": 32,
+      "status": "PASS",
+      "source": "Direct named parent edges are extracted from actual XAMCO_complete_v2.owl rdfs:subClassOf assertions; not inferred from class-list order.",
+      "parent_map": {
+        "AsthmaDisease": [
+          "LungDisease"
+        ],
+        "BibliographicEntity": [
+          "owl:Thing"
+        ],
+        "CerealConsumptiveDisease": [
+          "SpleenDisease"
+        ],
+        "ClinicalEntity": [
+          "owl:Thing"
+        ],
+        "Cough": [
+          "LungDisease"
+        ],
+        "DialecticalEntity": [
+          "owl:Thing"
+        ],
+        "Disease": [
+          "ClinicalEntity"
+        ],
+        "Epigastralgia": [
+          "SpleenDisease"
+        ],
+        "EtiologyPathogenesis": [
+          "DialecticalEntity"
+        ],
+        "FoodDamageDisease": [
+          "SpleenDisease"
+        ],
+        "Herb": [
+          "owl:Thing"
+        ],
+        "HungerHernia": [
+          "SpleenDisease"
+        ],
+        "LungAbscess": [
+          "LungDisease"
+        ],
+        "LungDisease": [
+          "Disease"
+        ],
+        "LungDistension": [
+          "LungDisease"
+        ],
+        "LungHeatDisease": [
+          "LungDisease"
+        ],
+        "LungImpediment": [
+          "LungDisease"
+        ],
+        "LungWilting": [
+          "LungDisease"
+        ],
+        "MedicalCaseEntity": [
+          "owl:Thing"
+        ],
+        "PersonEntity": [
+          "owl:Thing"
+        ],
+        "Prescription": [
+          "owl:Thing"
+        ],
+        "PulseManifestation": [
+          "ClinicalEntity"
+        ],
+        "SpleenDisease": [
+          "Disease"
+        ],
+        "Symptom": [
+          "ClinicalEntity"
+        ],
+        "Syndrome": [
+          "DialecticalEntity"
+        ],
+        "TherapeuticEntity": [
+          "owl:Thing"
+        ],
+        "TherapeuticMethod": [
+          "TherapeuticEntity"
+        ],
+        "TherapeuticPrinciple": [
+          "TherapeuticEntity"
+        ],
+        "TongueManifestation": [
+          "ClinicalEntity"
+        ],
+        "XinAnMedicalCase": [
+          "MedicalCaseEntity"
+        ],
+        "XinAnPhysician": [
+          "PersonEntity"
+        ],
+        "XinAnSourceBook": [
+          "BibliographicEntity"
+        ]
+      },
+      "nodes": [
+        {
+          "class_id": "BibliographicEntity",
+          "canonical_class_id": "BibliographicEntity",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "BibliographicEntity"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "BibliographicEntity"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "XinAnSourceBook",
+          "canonical_class_id": "XinAnSourceBook",
+          "parent_class_ids": [
+            "BibliographicEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "BibliographicEntity",
+            "XinAnSourceBook"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "BibliographicEntity",
+              "XinAnSourceBook"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "BibliographicEntity"
+          ]
+        },
+        {
+          "class_id": "ClinicalEntity",
+          "canonical_class_id": "ClinicalEntity",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "Disease",
+          "canonical_class_id": "Disease",
+          "parent_class_ids": [
+            "ClinicalEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity"
+          ]
+        },
+        {
+          "class_id": "LungDisease",
+          "canonical_class_id": "LungDisease",
+          "parent_class_ids": [
+            "Disease"
+          ],
+          "depth": 3,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease"
+          ]
+        },
+        {
+          "class_id": "AsthmaDisease",
+          "canonical_class_id": "AsthmaDisease",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "AsthmaDisease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "AsthmaDisease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "Cough",
+          "canonical_class_id": "Cough",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "Cough"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "Cough"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "LungAbscess",
+          "canonical_class_id": "LungAbscess",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungAbscess"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "LungAbscess"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "LungDistension",
+          "canonical_class_id": "LungDistension",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungDistension"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "LungDistension"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "LungHeatDisease",
+          "canonical_class_id": "LungHeatDisease",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungHeatDisease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "LungHeatDisease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "LungImpediment",
+          "canonical_class_id": "LungImpediment",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungImpediment"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "LungImpediment"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "LungWilting",
+          "canonical_class_id": "LungWilting",
+          "parent_class_ids": [
+            "LungDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungWilting"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "LungDisease",
+              "LungWilting"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        },
+        {
+          "class_id": "SpleenDisease",
+          "canonical_class_id": "SpleenDisease",
+          "parent_class_ids": [
+            "Disease"
+          ],
+          "depth": 3,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "SpleenDisease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease"
+          ]
+        },
+        {
+          "class_id": "CerealConsumptiveDisease",
+          "canonical_class_id": "CerealConsumptiveDisease",
+          "parent_class_ids": [
+            "SpleenDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "CerealConsumptiveDisease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "SpleenDisease",
+              "CerealConsumptiveDisease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease"
+          ]
+        },
+        {
+          "class_id": "Epigastralgia",
+          "canonical_class_id": "Epigastralgia",
+          "parent_class_ids": [
+            "SpleenDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "Epigastralgia"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "SpleenDisease",
+              "Epigastralgia"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease"
+          ]
+        },
+        {
+          "class_id": "FoodDamageDisease",
+          "canonical_class_id": "FoodDamageDisease",
+          "parent_class_ids": [
+            "SpleenDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "FoodDamageDisease"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "SpleenDisease",
+              "FoodDamageDisease"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease"
+          ]
+        },
+        {
+          "class_id": "HungerHernia",
+          "canonical_class_id": "HungerHernia",
+          "parent_class_ids": [
+            "SpleenDisease"
+          ],
+          "depth": 4,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "HungerHernia"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Disease",
+              "SpleenDisease",
+              "HungerHernia"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease"
+          ]
+        },
+        {
+          "class_id": "PulseManifestation",
+          "canonical_class_id": "PulseManifestation",
+          "parent_class_ids": [
+            "ClinicalEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "PulseManifestation"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "PulseManifestation"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity"
+          ]
+        },
+        {
+          "class_id": "Symptom",
+          "canonical_class_id": "Symptom",
+          "parent_class_ids": [
+            "ClinicalEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Symptom"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "Symptom"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity"
+          ]
+        },
+        {
+          "class_id": "TongueManifestation",
+          "canonical_class_id": "TongueManifestation",
+          "parent_class_ids": [
+            "ClinicalEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "ClinicalEntity",
+            "TongueManifestation"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "ClinicalEntity",
+              "TongueManifestation"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "ClinicalEntity"
+          ]
+        },
+        {
+          "class_id": "DialecticalEntity",
+          "canonical_class_id": "DialecticalEntity",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "DialecticalEntity"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "DialecticalEntity"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "EtiologyPathogenesis",
+          "canonical_class_id": "EtiologyPathogenesis",
+          "parent_class_ids": [
+            "DialecticalEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "DialecticalEntity",
+            "EtiologyPathogenesis"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "DialecticalEntity",
+              "EtiologyPathogenesis"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "DialecticalEntity"
+          ]
+        },
+        {
+          "class_id": "Syndrome",
+          "canonical_class_id": "Syndrome",
+          "parent_class_ids": [
+            "DialecticalEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "DialecticalEntity",
+            "Syndrome"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "DialecticalEntity",
+              "Syndrome"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "DialecticalEntity"
+          ]
+        },
+        {
+          "class_id": "Herb",
+          "canonical_class_id": "Herb",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "Herb"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "Herb"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "MedicalCaseEntity",
+          "canonical_class_id": "MedicalCaseEntity",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "MedicalCaseEntity"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "MedicalCaseEntity"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "XinAnMedicalCase",
+          "canonical_class_id": "XinAnMedicalCase",
+          "parent_class_ids": [
+            "MedicalCaseEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "MedicalCaseEntity",
+            "XinAnMedicalCase"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "MedicalCaseEntity",
+              "XinAnMedicalCase"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "MedicalCaseEntity"
+          ]
+        },
+        {
+          "class_id": "PersonEntity",
+          "canonical_class_id": "PersonEntity",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "PersonEntity"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "PersonEntity"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "XinAnPhysician",
+          "canonical_class_id": "XinAnPhysician",
+          "parent_class_ids": [
+            "PersonEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "PersonEntity",
+            "XinAnPhysician"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "PersonEntity",
+              "XinAnPhysician"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "PersonEntity"
+          ]
+        },
+        {
+          "class_id": "Prescription",
+          "canonical_class_id": "Prescription",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "Prescription"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "Prescription"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "TherapeuticEntity",
+          "canonical_class_id": "TherapeuticEntity",
+          "parent_class_ids": [
+            "owl:Thing"
+          ],
+          "depth": 1,
+          "hierarchy_path": [
+            "owl:Thing",
+            "TherapeuticEntity"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "TherapeuticEntity"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing"
+          ]
+        },
+        {
+          "class_id": "TherapeuticMethod",
+          "canonical_class_id": "TherapeuticMethod",
+          "parent_class_ids": [
+            "TherapeuticEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "TherapeuticEntity",
+            "TherapeuticMethod"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "TherapeuticEntity",
+              "TherapeuticMethod"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "TherapeuticEntity"
+          ]
+        },
+        {
+          "class_id": "TherapeuticPrinciple",
+          "canonical_class_id": "TherapeuticPrinciple",
+          "parent_class_ids": [
+            "TherapeuticEntity"
+          ],
+          "depth": 2,
+          "hierarchy_path": [
+            "owl:Thing",
+            "TherapeuticEntity",
+            "TherapeuticPrinciple"
+          ],
+          "all_hierarchy_paths": [
+            [
+              "owl:Thing",
+              "TherapeuticEntity",
+              "TherapeuticPrinciple"
+            ]
+          ],
+          "ancestor_classes": [
+            "owl:Thing",
+            "TherapeuticEntity"
+          ]
+        }
+      ],
+      "tree_text": "owl:Thing\n  └─ BibliographicEntity\n    └─ XinAnSourceBook\n  └─ ClinicalEntity\n    └─ Disease\n      └─ LungDisease\n        └─ AsthmaDisease\n        └─ Cough\n        └─ LungAbscess\n        └─ LungDistension\n        └─ LungHeatDisease\n        └─ LungImpediment\n        └─ LungWilting\n      └─ SpleenDisease\n        └─ CerealConsumptiveDisease\n        └─ Epigastralgia\n        └─ FoodDamageDisease\n        └─ HungerHernia\n    └─ PulseManifestation\n    └─ Symptom\n    └─ TongueManifestation\n  └─ DialecticalEntity\n    └─ EtiologyPathogenesis\n    └─ Syndrome\n  └─ Herb\n  └─ MedicalCaseEntity\n    └─ XinAnMedicalCase\n  └─ PersonEntity\n    └─ XinAnPhysician\n  └─ Prescription\n  └─ TherapeuticEntity\n    └─ TherapeuticMethod\n    └─ TherapeuticPrinciple",
+      "validation": {
+        "missing_expected_classes": [],
+        "unexpected_classes": [],
+        "independent_top_level_checks": {
+          "Herb": {
+            "expected_parent": "owl:Thing",
+            "actual_parent": [
+              "owl:Thing"
+            ],
+            "status": "PASS"
+          },
+          "Prescription": {
+            "expected_parent": "owl:Thing",
+            "actual_parent": [
+              "owl:Thing"
+            ],
+            "status": "PASS"
+          }
+        },
+        "all_listed_classes_present": true,
+        "parent_edges_source": "OWL assertions; no hardcoded parent edges"
+      },
+      "special_independent_classes": [
+        "Herb",
+        "Prescription"
+      ]
+    },
+    "object_property_count": 13,
+    "relations_used_in_case_graph": [
+      "hasDisease",
+      "hasEtiologyPathogenesis",
+      "hasHerbComponent",
+      "hasPhysician",
+      "hasPrescription",
+      "hasPulseManifestation",
+      "hasSourceBook",
+      "hasSymptom",
+      "hasSyndrome",
+      "hasTherapeuticMethod",
+      "hasTherapeuticPrinciple",
+      "hasTongueManifestation"
+    ],
+    "schema_relations_without_case_gold_by_design": [
+      "hasAssociatedSourceBook"
+    ]
+  },
+  "dataset": {
+    "case_count": 312,
+    "reference_triple_count": 7325,
+    "reference_entity_node_mentions": 7614,
+    "reference_triples_by_relation": {
+      "hasDisease": 312,
+      "hasEtiologyPathogenesis": 692,
+      "hasHerbComponent": 3248,
+      "hasPhysician": 312,
+      "hasPrescription": 358,
+      "hasPulseManifestation": 125,
+      "hasSourceBook": 312,
+      "hasSymptom": 951,
+      "hasSyndrome": 364,
+      "hasTherapeuticMethod": 349,
+      "hasTherapeuticPrinciple": 254,
+      "hasTongueManifestation": 48
+    },
+    "cases_by_triple_count": {
+      "12": 8,
+      "13": 4,
+      "14": 8,
+      "15": 9,
+      "16": 15,
+      "17": 10,
+      "18": 18,
+      "19": 20,
+      "20": 19,
+      "21": 18,
+      "22": 17,
+      "23": 24,
+      "24": 26,
+      "25": 13,
+      "26": 21,
+      "27": 18,
+      "28": 6,
+      "29": 13,
+      "30": 8,
+      "31": 4,
+      "32": 6,
+      "33": 5,
+      "34": 2,
+      "35": 2,
+      "36": 2,
+      "37": 1,
+      "38": 2,
+      "39": 4,
+      "40": 4,
+      "44": 1,
+      "45": 1,
+      "47": 1,
+      "49": 1,
+      "61": 1
+    },
+    "schema_pattern_count": 12,
+    "schema_pattern_distribution": [
+      {
+        "subject_type": "Prescription",
+        "relation": "hasHerbComponent",
+        "object_type": "Herb",
+        "count": 3248
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasDisease",
+        "object_type": "Disease",
+        "count": 312
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasEtiologyPathogenesis",
+        "object_type": "EtiologyPathogenesis",
+        "count": 692
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasPhysician",
+        "object_type": "XinAnPhysician",
+        "count": 312
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasPrescription",
+        "object_type": "Prescription",
+        "count": 358
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasPulseManifestation",
+        "object_type": "PulseManifestation",
+        "count": 125
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasSourceBook",
+        "object_type": "XinAnSourceBook",
+        "count": 312
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasSymptom",
+        "object_type": "Symptom",
+        "count": 951
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasSyndrome",
+        "object_type": "Syndrome",
+        "count": 364
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasTherapeuticMethod",
+        "object_type": "TherapeuticMethod",
+        "count": 349
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasTherapeuticPrinciple",
+        "object_type": "TherapeuticPrinciple",
+        "count": 254
+      },
+      {
+        "subject_type": "XinAnMedicalCase",
+        "relation": "hasTongueManifestation",
+        "object_type": "TongueManifestation",
+        "count": 48
+      }
+    ],
+    "split_seed": 42,
+    "split_ratios_target": {
+      "train": 0.7,
+      "validation": 0.1,
+      "test": 0.20000000000000004
+    },
+    "split_stats": {
+      "train": {
+        "case_count": 218,
+        "triple_count": 5104,
+        "relation_distribution": {
+          "hasDisease": 218,
+          "hasEtiologyPathogenesis": 471,
+          "hasHerbComponent": 2292,
+          "hasPhysician": 218,
+          "hasPrescription": 250,
+          "hasPulseManifestation": 79,
+          "hasSourceBook": 218,
+          "hasSymptom": 659,
+          "hasSyndrome": 259,
+          "hasTherapeuticMethod": 231,
+          "hasTherapeuticPrinciple": 174,
+          "hasTongueManifestation": 35
+        },
+        "unique_relations_covered": 12
+      },
+      "validation": {
+        "case_count": 31,
+        "triple_count": 778,
+        "relation_distribution": {
+          "hasDisease": 31,
+          "hasEtiologyPathogenesis": 69,
+          "hasHerbComponent": 332,
+          "hasPhysician": 31,
+          "hasPrescription": 35,
+          "hasPulseManifestation": 20,
+          "hasSourceBook": 31,
+          "hasSymptom": 105,
+          "hasSyndrome": 33,
+          "hasTherapeuticMethod": 54,
+          "hasTherapeuticPrinciple": 35,
+          "hasTongueManifestation": 2
+        },
+        "unique_relations_covered": 12
+      },
+      "test": {
+        "case_count": 63,
+        "triple_count": 1443,
+        "relation_distribution": {
+          "hasDisease": 63,
+          "hasEtiologyPathogenesis": 152,
+          "hasHerbComponent": 624,
+          "hasPhysician": 63,
+          "hasPrescription": 73,
+          "hasPulseManifestation": 26,
+          "hasSourceBook": 63,
+          "hasSymptom": 187,
+          "hasSyndrome": 72,
+          "hasTherapeuticMethod": 64,
+          "hasTherapeuticPrinciple": 45,
+          "hasTongueManifestation": 11
+        },
+        "unique_relations_covered": 12
+      }
+    },
+    "test_eval_subset": {
+      "case_count": 50,
+      "reference_triple_count": 1111,
+      "unique_relations_covered": 12,
+      "selected_case_ids": [
+        "3-11-24a",
+        "3-11-32a",
+        "3-11-33a",
+        "3-11-38a",
+        "3-13-2a",
+        "3-14-100a",
+        "3-14-111a",
+        "3-14-116a",
+        "3-14-117a",
+        "3-14-12a",
+        "3-14-131a",
+        "3-14-134a",
+        "3-14-23a",
+        "3-14-31a",
+        "3-14-49a",
+        "3-14-50a",
+        "3-14-63a",
+        "3-14-69a",
+        "3-14-73a",
+        "3-14-81a",
+        "3-14-82a",
+        "3-14-83a",
+        "3-14-85a",
+        "3-14-87a",
+        "3-14-90a",
+        "3-14-99a",
+        "4-1-282a",
+        "4-1-287a",
+        "4-1-292a",
+        "4-1-319a",
+        "4-1-331a",
+        "4-1-333a",
+        "4-1-336a",
+        "4-1-344a",
+        "4-1-346a",
+        "4-1-354a",
+        "4-3-11a",
+        "4-3-40a",
+        "4-3-67a",
+        "4-3-79a",
+        "4-4-12a",
+        "4-4-3a",
+        "4-4-6a",
+        "4-5-11a",
+        "4-5-7a",
+        "4-5-9a",
+        "4-6-2a",
+        "4-6-3a",
+        "4-6-7a",
+        "4-6-8a"
+      ],
+      "selection_rule": "test split 内确定性贪心优先覆盖关系类型，随后固定种子补足至最多50例；不按Gold输出模型。"
+    }
+  },
+  "alignment_audit": {
+    "reference_triple_count": 7325,
+    "automatic_text_support_tier_counts": {
+      "A1_TEXT_AND_STRUCTURED_FIELD_CORROBORATED": 5872,
+      "A2_STRUCTURED_FIELD_MATCH_TEXT_LITERAL_NOT_FOUND": 1453
+    },
+    "text_and_field_corroborated_reference_count": 5872,
+    "structured_field_corroborated_reference_count": 7325,
+    "manual_review_required_for_build": false,
+    "automatic_alignment_status": "COMPLETED_BY_DETERMINISTIC_RULES",
+    "gold_semantic_validation": "NOT_CLAIMED; reference facts are sourced from XAMCO V2 OWL/V5 ABox; automatic text tiers are corroboration signals, not human-verified semantic judgments",
+    "explicit_domain_range_audit_counts": {
+      "PASS": 7325
+    },
+    "important_note": "词面命中不等于语义证据；结构化字段匹配不等于原文明确陈述。每条三元组保留 OWL/ABox 来源、关系端点类型与自动文本/字段证据层级；不把自动词面匹配宣称为人工语义确认。"
+  },
+  "evaluation_design": {
+    "primary_task": "weakly_supervised_medical_case_text_to_schema_constrained_knowledge_graph",
+    "input": "原始医案文本 + XAMCO 类层级/对象属性 Schema；参考图谱由独立的版本固定 OWL/V5 ABox 生成并与模型输入物理隔离",
+    "output": "实体节点 + (subject, relation, object) triples + each triple's (subject_type, relation, object_type) schema pattern",
+    "triple_level_metrics": [
+      "与完整自动参考图谱的一致性：entity/triple Precision/Recall/Micro-F1、Macro-F1、per-relation F1",
+      "A1/A2证据分层下的分层一致性指标"
+    ],
+    "schema_level_metrics": [
+      "合法关系使用率",
+      "实体类型 Exact Accuracy",
+      "层级祖先兼容率",
+      "显式 Domain/Range 违反率（仅在 OWL 已显式声明且可直接判断时计算）",
+      "三元组与类型级 Schema 对齐率"
+    ],
+    "hierarchy_metric_note": "每个实体 Gold 同时保留最具体类型、祖先类型闭包和层级路径；正式评价时同时报告精确类型匹配和层级兼容情况，不把只预测到宽泛祖先类当成与具体叶节点完全等价。",
+  },
+  "notes": [
+    "部分关系只与结构化字段自动对齐，原文没有词面命中；保留为结构化参考标签并标为 A2，不宣称是显式文本事实。",
+    "所有参考 Gold 均自动从版本固定的 OWL/V5 ABox 生成；A1–A4 是自动文本证据分层，不是人工语义审核结果。论文中须将主结果表述为与结构化参考图谱的一致性。",
+    "数据集按医案划分，保证同一医案关系不跨 split；但标准医学实体可跨不同医案重复，因此不是实体完全不相交划分。",
+    "本构建任务评价三元组事实正确性与类型级 Schema 合规性。"
+  ],
+  "output_dir": "H:\\LAB\\out-data\\out(build_data)\\XAMCO_Instruction_Dataset\\003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold\\01_自动Gold首次构建"
+}

@@ -1,0 +1,2000 @@
+{
+  "ontology_name": "XAMCO",
+  "ontology_version": "XAMCO_complete_v2.owl",
+  "schema_source": "H:\\LAB\\out-data\\out(文档处理)\\XAMCO_complete_v2.owl",
+  "class_count": 32,
+  "class_hierarchy": {
+    "root": "owl:Thing",
+    "node_count_including_root": 33,
+    "xamco_named_class_count": 32,
+    "status": "PASS",
+    "source": "Direct named parent edges are extracted from actual XAMCO_complete_v2.owl rdfs:subClassOf assertions; not inferred from class-list order.",
+    "parent_map": {
+      "AsthmaDisease": [
+        "LungDisease"
+      ],
+      "BibliographicEntity": [
+        "owl:Thing"
+      ],
+      "CerealConsumptiveDisease": [
+        "SpleenDisease"
+      ],
+      "ClinicalEntity": [
+        "owl:Thing"
+      ],
+      "Cough": [
+        "LungDisease"
+      ],
+      "DialecticalEntity": [
+        "owl:Thing"
+      ],
+      "Disease": [
+        "ClinicalEntity"
+      ],
+      "Epigastralgia": [
+        "SpleenDisease"
+      ],
+      "EtiologyPathogenesis": [
+        "DialecticalEntity"
+      ],
+      "FoodDamageDisease": [
+        "SpleenDisease"
+      ],
+      "Herb": [
+        "owl:Thing"
+      ],
+      "HungerHernia": [
+        "SpleenDisease"
+      ],
+      "LungAbscess": [
+        "LungDisease"
+      ],
+      "LungDisease": [
+        "Disease"
+      ],
+      "LungDistension": [
+        "LungDisease"
+      ],
+      "LungHeatDisease": [
+        "LungDisease"
+      ],
+      "LungImpediment": [
+        "LungDisease"
+      ],
+      "LungWilting": [
+        "LungDisease"
+      ],
+      "MedicalCaseEntity": [
+        "owl:Thing"
+      ],
+      "PersonEntity": [
+        "owl:Thing"
+      ],
+      "Prescription": [
+        "owl:Thing"
+      ],
+      "PulseManifestation": [
+        "ClinicalEntity"
+      ],
+      "SpleenDisease": [
+        "Disease"
+      ],
+      "Symptom": [
+        "ClinicalEntity"
+      ],
+      "Syndrome": [
+        "DialecticalEntity"
+      ],
+      "TherapeuticEntity": [
+        "owl:Thing"
+      ],
+      "TherapeuticMethod": [
+        "TherapeuticEntity"
+      ],
+      "TherapeuticPrinciple": [
+        "TherapeuticEntity"
+      ],
+      "TongueManifestation": [
+        "ClinicalEntity"
+      ],
+      "XinAnMedicalCase": [
+        "MedicalCaseEntity"
+      ],
+      "XinAnPhysician": [
+        "PersonEntity"
+      ],
+      "XinAnSourceBook": [
+        "BibliographicEntity"
+      ]
+    },
+    "nodes": [
+      {
+        "class_id": "BibliographicEntity",
+        "canonical_class_id": "BibliographicEntity",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "BibliographicEntity"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "BibliographicEntity"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "XinAnSourceBook",
+        "canonical_class_id": "XinAnSourceBook",
+        "parent_class_ids": [
+          "BibliographicEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "BibliographicEntity",
+          "XinAnSourceBook"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "BibliographicEntity",
+            "XinAnSourceBook"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "BibliographicEntity"
+        ]
+      },
+      {
+        "class_id": "ClinicalEntity",
+        "canonical_class_id": "ClinicalEntity",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "Disease",
+        "canonical_class_id": "Disease",
+        "parent_class_ids": [
+          "ClinicalEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity"
+        ]
+      },
+      {
+        "class_id": "LungDisease",
+        "canonical_class_id": "LungDisease",
+        "parent_class_ids": [
+          "Disease"
+        ],
+        "depth": 3,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease"
+        ]
+      },
+      {
+        "class_id": "AsthmaDisease",
+        "canonical_class_id": "AsthmaDisease",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "AsthmaDisease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "AsthmaDisease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "Cough",
+        "canonical_class_id": "Cough",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "Cough"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "Cough"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "LungAbscess",
+        "canonical_class_id": "LungAbscess",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "LungAbscess"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungAbscess"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "LungDistension",
+        "canonical_class_id": "LungDistension",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "LungDistension"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungDistension"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "LungHeatDisease",
+        "canonical_class_id": "LungHeatDisease",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "LungHeatDisease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungHeatDisease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "LungImpediment",
+        "canonical_class_id": "LungImpediment",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "LungImpediment"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungImpediment"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "LungWilting",
+        "canonical_class_id": "LungWilting",
+        "parent_class_ids": [
+          "LungDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease",
+          "LungWilting"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "LungDisease",
+            "LungWilting"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "LungDisease"
+        ]
+      },
+      {
+        "class_id": "SpleenDisease",
+        "canonical_class_id": "SpleenDisease",
+        "parent_class_ids": [
+          "Disease"
+        ],
+        "depth": 3,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease"
+        ]
+      },
+      {
+        "class_id": "CerealConsumptiveDisease",
+        "canonical_class_id": "CerealConsumptiveDisease",
+        "parent_class_ids": [
+          "SpleenDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease",
+          "CerealConsumptiveDisease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "CerealConsumptiveDisease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease"
+        ]
+      },
+      {
+        "class_id": "Epigastralgia",
+        "canonical_class_id": "Epigastralgia",
+        "parent_class_ids": [
+          "SpleenDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease",
+          "Epigastralgia"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "Epigastralgia"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease"
+        ]
+      },
+      {
+        "class_id": "FoodDamageDisease",
+        "canonical_class_id": "FoodDamageDisease",
+        "parent_class_ids": [
+          "SpleenDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease",
+          "FoodDamageDisease"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "FoodDamageDisease"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease"
+        ]
+      },
+      {
+        "class_id": "HungerHernia",
+        "canonical_class_id": "HungerHernia",
+        "parent_class_ids": [
+          "SpleenDisease"
+        ],
+        "depth": 4,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease",
+          "HungerHernia"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Disease",
+            "SpleenDisease",
+            "HungerHernia"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Disease",
+          "SpleenDisease"
+        ]
+      },
+      {
+        "class_id": "PulseManifestation",
+        "canonical_class_id": "PulseManifestation",
+        "parent_class_ids": [
+          "ClinicalEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "PulseManifestation"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "PulseManifestation"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity"
+        ]
+      },
+      {
+        "class_id": "Symptom",
+        "canonical_class_id": "Symptom",
+        "parent_class_ids": [
+          "ClinicalEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "Symptom"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "Symptom"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity"
+        ]
+      },
+      {
+        "class_id": "TongueManifestation",
+        "canonical_class_id": "TongueManifestation",
+        "parent_class_ids": [
+          "ClinicalEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "ClinicalEntity",
+          "TongueManifestation"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "ClinicalEntity",
+            "TongueManifestation"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "ClinicalEntity"
+        ]
+      },
+      {
+        "class_id": "DialecticalEntity",
+        "canonical_class_id": "DialecticalEntity",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "DialecticalEntity"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "DialecticalEntity"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "EtiologyPathogenesis",
+        "canonical_class_id": "EtiologyPathogenesis",
+        "parent_class_ids": [
+          "DialecticalEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "DialecticalEntity",
+          "EtiologyPathogenesis"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "DialecticalEntity",
+            "EtiologyPathogenesis"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "DialecticalEntity"
+        ]
+      },
+      {
+        "class_id": "Syndrome",
+        "canonical_class_id": "Syndrome",
+        "parent_class_ids": [
+          "DialecticalEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "DialecticalEntity",
+          "Syndrome"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "DialecticalEntity",
+            "Syndrome"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "DialecticalEntity"
+        ]
+      },
+      {
+        "class_id": "Herb",
+        "canonical_class_id": "Herb",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "Herb"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "Herb"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "MedicalCaseEntity",
+        "canonical_class_id": "MedicalCaseEntity",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "MedicalCaseEntity"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "MedicalCaseEntity"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "XinAnMedicalCase",
+        "canonical_class_id": "XinAnMedicalCase",
+        "parent_class_ids": [
+          "MedicalCaseEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "MedicalCaseEntity",
+          "XinAnMedicalCase"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "MedicalCaseEntity",
+            "XinAnMedicalCase"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "MedicalCaseEntity"
+        ]
+      },
+      {
+        "class_id": "PersonEntity",
+        "canonical_class_id": "PersonEntity",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "PersonEntity"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "PersonEntity"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "XinAnPhysician",
+        "canonical_class_id": "XinAnPhysician",
+        "parent_class_ids": [
+          "PersonEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "PersonEntity",
+          "XinAnPhysician"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "PersonEntity",
+            "XinAnPhysician"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "PersonEntity"
+        ]
+      },
+      {
+        "class_id": "Prescription",
+        "canonical_class_id": "Prescription",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "Prescription"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "Prescription"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "TherapeuticEntity",
+        "canonical_class_id": "TherapeuticEntity",
+        "parent_class_ids": [
+          "owl:Thing"
+        ],
+        "depth": 1,
+        "hierarchy_path": [
+          "owl:Thing",
+          "TherapeuticEntity"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "TherapeuticEntity"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing"
+        ]
+      },
+      {
+        "class_id": "TherapeuticMethod",
+        "canonical_class_id": "TherapeuticMethod",
+        "parent_class_ids": [
+          "TherapeuticEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "TherapeuticEntity",
+          "TherapeuticMethod"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "TherapeuticEntity",
+            "TherapeuticMethod"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "TherapeuticEntity"
+        ]
+      },
+      {
+        "class_id": "TherapeuticPrinciple",
+        "canonical_class_id": "TherapeuticPrinciple",
+        "parent_class_ids": [
+          "TherapeuticEntity"
+        ],
+        "depth": 2,
+        "hierarchy_path": [
+          "owl:Thing",
+          "TherapeuticEntity",
+          "TherapeuticPrinciple"
+        ],
+        "all_hierarchy_paths": [
+          [
+            "owl:Thing",
+            "TherapeuticEntity",
+            "TherapeuticPrinciple"
+          ]
+        ],
+        "ancestor_classes": [
+          "owl:Thing",
+          "TherapeuticEntity"
+        ]
+      }
+    ],
+    "tree_text": "owl:Thing\n  └─ BibliographicEntity\n    └─ XinAnSourceBook\n  └─ ClinicalEntity\n    └─ Disease\n      └─ LungDisease\n        └─ AsthmaDisease\n        └─ Cough\n        └─ LungAbscess\n        └─ LungDistension\n        └─ LungHeatDisease\n        └─ LungImpediment\n        └─ LungWilting\n      └─ SpleenDisease\n        └─ CerealConsumptiveDisease\n        └─ Epigastralgia\n        └─ FoodDamageDisease\n        └─ HungerHernia\n    └─ PulseManifestation\n    └─ Symptom\n    └─ TongueManifestation\n  └─ DialecticalEntity\n    └─ EtiologyPathogenesis\n    └─ Syndrome\n  └─ Herb\n  └─ MedicalCaseEntity\n    └─ XinAnMedicalCase\n  └─ PersonEntity\n    └─ XinAnPhysician\n  └─ Prescription\n  └─ TherapeuticEntity\n    └─ TherapeuticMethod\n    └─ TherapeuticPrinciple",
+    "validation": {
+      "missing_expected_classes": [],
+      "unexpected_classes": [],
+      "independent_top_level_checks": {
+        "Herb": {
+          "expected_parent": "owl:Thing",
+          "actual_parent": [
+            "owl:Thing"
+          ],
+          "status": "PASS"
+        },
+        "Prescription": {
+          "expected_parent": "owl:Thing",
+          "actual_parent": [
+            "owl:Thing"
+          ],
+          "status": "PASS"
+        }
+      },
+      "all_listed_classes_present": true,
+      "parent_edges_source": "OWL assertions; no hardcoded parent edges"
+    },
+    "special_independent_classes": [
+      "Herb",
+      "Prescription"
+    ]
+  },
+  "object_property_count": 13,
+  "classes": {
+    "AsthmaDisease": {
+      "class_id": "AsthmaDisease",
+      "canonical_class_id": "AsthmaDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#AsthmaDisease",
+      "label": "哮喘病",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，哮喘为肺系疾病相关概念。因先天不足，或久病肺、脾、肾三脏虚损，致使宿痰留伏体内，或由外邪引动，痰阻气道所致。临床以发作性咳喘、气促，胸廓胀满，端坐呼吸，喉中哮鸣有声，甚则喘息不得平卧等为特征的肺系病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "AsthmaDisease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "BibliographicEntity": {
+      "class_id": "BibliographicEntity",
+      "canonical_class_id": "BibliographicEntity",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#BibliographicEntity",
+      "label": "文献实体",
+      "definitions": [
+        "用于表示与新安医学古籍医案相关的文献资源知识实体。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "BibliographicEntity"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "CerealConsumptiveDisease": {
+      "class_id": "CerealConsumptiveDisease",
+      "canonical_class_id": "CerealConsumptiveDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#CerealConsumptiveDisease",
+      "label": "谷劳",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，谷劳为脾系疾病相关概念。因脾胃虚弱，谷气不能传化所致。临床以食后困倦，饱食则欲卧，肢体重着，或伴见腹满、善饥、不食等为特征的脾系病。"
+      ],
+      "direct_superclasses": [
+        "脾病 [SpleenDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease",
+        "CerealConsumptiveDisease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease"
+      ],
+      "parent_class_ids": [
+        "SpleenDisease"
+      ],
+      "depth": 4
+    },
+    "ClinicalEntity": {
+      "class_id": "ClinicalEntity",
+      "canonical_class_id": "ClinicalEntity",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#ClinicalEntity",
+      "label": "临床实体",
+      "definitions": [
+        "用于表示新安医学古籍医案中与临床表现及疾病相关的知识实体，包括疾病、症状、舌象和脉象等概念。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "Cough": {
+      "class_id": "Cough",
+      "canonical_class_id": "Cough",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Cough",
+      "label": "咳嗽",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，咳嗽为肺系相关临床概念。临床以从肺经喉发出“咳、咳”有声为特征的临床表现。多因六淫外邪袭肺，或有害气体刺激，痰饮停肺，气阴亏虚等致使肺失清肃，肺气上逆所致。常见于外感病、肺系病，以及其他脏腑疾病影响到肺的疾病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "Cough"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "DialecticalEntity": {
+      "class_id": "DialecticalEntity",
+      "canonical_class_id": "DialecticalEntity",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#DialecticalEntity",
+      "label": "辨证实体",
+      "definitions": [
+        "用于表示新安医学古籍医案中与辨证分析相关的知识实体，包括证候和病因病机等概念，用于组织医案中的辨证知识信息。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "DialecticalEntity"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "Disease": {
+      "class_id": "Disease",
+      "canonical_class_id": "Disease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Disease",
+      "label": "疾病",
+      "definitions": [
+        "用于表示新安医学古籍医案中记录的疾病相关概念，用于组织医案中的疾病知识信息。"
+      ],
+      "direct_superclasses": [
+        "临床实体 [ClinicalEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity"
+      ],
+      "parent_class_ids": [
+        "ClinicalEntity"
+      ],
+      "depth": 2
+    },
+    "Epigastralgia": {
+      "class_id": "Epigastralgia",
+      "canonical_class_id": "Epigastralgia",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Epigastralgia",
+      "label": "胃痛",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，胃痛为脾胃相关临床概念。临床以自觉剑突下的上腹部疼痛，或切按则痛等为特征的临床表现。多因寒热侵扰，或饮食失调，阴阳气血不足，气滞血瘀等，使胃失和降所致。常见于胃部病变及肠、胰、胆、肝、脾的病变，亦可见于厥心痛等。"
+      ],
+      "direct_superclasses": [
+        "脾病 [SpleenDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease",
+        "Epigastralgia"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease"
+      ],
+      "parent_class_ids": [
+        "SpleenDisease"
+      ],
+      "depth": 4
+    },
+    "EtiologyPathogenesis": {
+      "class_id": "EtiologyPathogenesis",
+      "canonical_class_id": "EtiologyPathogenesis",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#EtiologyPathogenesis",
+      "label": "病因病机",
+      "definitions": [
+        "用于表示新安医学古籍医案中与辨证分析相关的病因病机知识实体，描述疾病发生发展过程中相关病因因素及病理变化机制，用于组织医案中的病因病机信息。"
+      ],
+      "direct_superclasses": [
+        "辨证实体 [DialecticalEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "DialecticalEntity",
+        "EtiologyPathogenesis"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "DialecticalEntity"
+      ],
+      "parent_class_ids": [
+        "DialecticalEntity"
+      ],
+      "depth": 2
+    },
+    "FoodDamageDisease": {
+      "class_id": "FoodDamageDisease",
+      "canonical_class_id": "FoodDamageDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#FoodDamageDisease",
+      "label": "伤食病",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，伤食为脾系疾病相关概念。因暴饮暴食，损伤脾胃，或因宿食未化，感受风寒，食积胃肠，运化不及所致。临床以恶心、厌食，嗳腐吐馊，脘痞、腹胀等为特征的急性脾系病。"
+      ],
+      "direct_superclasses": [
+        "脾病 [SpleenDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease",
+        "FoodDamageDisease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease"
+      ],
+      "parent_class_ids": [
+        "SpleenDisease"
+      ],
+      "depth": 4
+    },
+    "Herb": {
+      "class_id": "Herb",
+      "canonical_class_id": "Herb",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Herb",
+      "label": "药物",
+      "definitions": [
+        "用于表示新安医学古籍医案处方中所包含的药物实体，用于组织医案中的药物组成信息。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "Herb"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "HungerHernia": {
+      "class_id": "HungerHernia",
+      "canonical_class_id": "HungerHernia",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#HungerHernia",
+      "label": "饥疝",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，饥疝为脾系疾病相关概念。因禀赋阳虚，或过食寒凉生冷，寒气客于足阳明、手少阴之络所致。临床以食后即饥，饥则胃痛，得食或温稍缓等为特征的脾系病。"
+      ],
+      "direct_superclasses": [
+        "脾病 [SpleenDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease",
+        "HungerHernia"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease"
+      ],
+      "parent_class_ids": [
+        "SpleenDisease"
+      ],
+      "depth": 4
+    },
+    "LungAbscess": {
+      "class_id": "LungAbscess",
+      "canonical_class_id": "LungAbscess",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungAbscess",
+      "label": "肺痈",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，肺痈为肺系疾病相关概念。因热毒壅肺，使肺叶生疮，血败肉腐，形成痈脓所致。临床以骤然发热，咳嗽，胸痛，咯腥臭脓血痰等为特征的急性肺系病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "LungAbscess"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "LungDisease": {
+      "class_id": "LungDisease",
+      "canonical_class_id": "LungDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDisease",
+      "label": "肺病",
+      "definitions": [
+        "用于表示新安医学古籍医案中属于肺系疾病范畴的疾病分类概念，用于组织肺系相关疾病知识。"
+      ],
+      "direct_superclasses": [
+        "疾病 [Disease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease"
+      ],
+      "parent_class_ids": [
+        "Disease"
+      ],
+      "depth": 3
+    },
+    "LungDistension": {
+      "class_id": "LungDistension",
+      "canonical_class_id": "LungDistension",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungDistension",
+      "label": "肺胀",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，肺胀为肺系疾病相关概念。因肺咳、哮病久治不愈，肺气壅滞，久胀不敛，肺叶充胸胀廓所致。临床以胸廓膨胀，憋闷喘息，咳嗽、痰多，动辄气促，面色晦暗，唇舌紫绀，甚或喘脱，咯血，神昏等为特征的慢性肺系病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "LungDistension"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "LungHeatDisease": {
+      "class_id": "LungHeatDisease",
+      "canonical_class_id": "LungHeatDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungHeatDisease",
+      "label": "肺瘅",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，肺瘅为肺系疾病相关概念。因邪热入肺，或脏腑瘅热及肺，痰热壅肺，肺失清肃所致。临床以咳嗽，痰黄而稠，或痰中夹血，口渴，可伴见潮热、寒热，胸胁肋痛，大便秘结，小便黄等为特征的肺系病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "LungHeatDisease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "LungImpediment": {
+      "class_id": "LungImpediment",
+      "canonical_class_id": "LungImpediment",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungImpediment",
+      "label": "肺痹",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，肺痹为肺系疾病相关概念。因风寒痰湿等邪蕴肺，或肺胀、肺痿等久病伤肺，肺中虚冷，痰瘀互结，痹阻肺络所致。临床以喘促憋闷，胸膈胀满，动辄尤甚，干咳、少痰，痰白泡沫，面色黯黑，口唇紫绀，可伴见呕吐，胸高、胁胀，甚则呼吸困难，浮肿，心悸等为特征的持续进行性肺系病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "LungImpediment"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "LungWilting": {
+      "class_id": "LungWilting",
+      "canonical_class_id": "LungWilting",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#LungWilting",
+      "label": "肺痿",
+      "definitions": [
+        "参考GB/T 16751.1-2023相关术语，肺痿为肺系疾病相关概念。因咳喘日久不愈，肺气受损，津液耗伤，使肺叶枯萎或痿弱不用所致。临床以气短，咯吐浊唾涎沫等为特征的慢性肺系病。"
+      ],
+      "direct_superclasses": [
+        "肺病 [LungDisease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease",
+        "LungWilting"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "LungDisease"
+      ],
+      "parent_class_ids": [
+        "LungDisease"
+      ],
+      "depth": 4
+    },
+    "MedicalCaseEntity": {
+      "class_id": "MedicalCaseEntity",
+      "canonical_class_id": "MedicalCaseEntity",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#MedicalCaseEntity",
+      "label": "医案实体",
+      "definitions": [
+        "用于表示医学案例相关的知识实体，是XAMCO本体中用于组织医案信息的基础概念类。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "MedicalCaseEntity"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "PersonEntity": {
+      "class_id": "PersonEntity",
+      "canonical_class_id": "PersonEntity",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PersonEntity",
+      "label": "人物实体",
+      "definitions": [
+        "用于表示新安医学古籍医案相关人物信息的基础知识实体。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "PersonEntity"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "Prescription": {
+      "class_id": "Prescription",
+      "canonical_class_id": "Prescription",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Prescription",
+      "label": "处方",
+      "definitions": [
+        "用于表示新安医学古籍医案中记录的处方实体，用于组织医案中的处方信息。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "Prescription"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "PulseManifestation": {
+      "class_id": "PulseManifestation",
+      "canonical_class_id": "PulseManifestation",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#PulseManifestation",
+      "label": "脉象",
+      "definitions": [
+        "用于表示新安医学古籍医案中记录的脉象表现实体。"
+      ],
+      "direct_superclasses": [
+        "临床实体 [ClinicalEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "PulseManifestation"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity"
+      ],
+      "parent_class_ids": [
+        "ClinicalEntity"
+      ],
+      "depth": 2
+    },
+    "SpleenDisease": {
+      "class_id": "SpleenDisease",
+      "canonical_class_id": "SpleenDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#SpleenDisease",
+      "label": "脾病",
+      "definitions": [
+        "用于表示新安医学古籍医案中属于脾系疾病范畴的疾病分类概念，用于组织脾系相关疾病知识。"
+      ],
+      "direct_superclasses": [
+        "疾病 [Disease]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease",
+        "SpleenDisease"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Disease"
+      ],
+      "parent_class_ids": [
+        "Disease"
+      ],
+      "depth": 3
+    },
+    "Symptom": {
+      "class_id": "Symptom",
+      "canonical_class_id": "Symptom",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Symptom",
+      "label": "症状",
+      "definitions": [
+        "用于表示新安医学古籍医案中患者所表现出的症状实体。"
+      ],
+      "direct_superclasses": [
+        "临床实体 [ClinicalEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "Symptom"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity"
+      ],
+      "parent_class_ids": [
+        "ClinicalEntity"
+      ],
+      "depth": 2
+    },
+    "Syndrome": {
+      "class_id": "Syndrome",
+      "canonical_class_id": "Syndrome",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#Syndrome",
+      "label": "证候",
+      "definitions": [
+        "用于表示新安医学古籍医案中根据症状、舌象、脉象及相关辨证信息归纳形成的证候概念，用于组织医案中的辨证结果信息。"
+      ],
+      "direct_superclasses": [
+        "辨证实体 [DialecticalEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "DialecticalEntity",
+        "Syndrome"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "DialecticalEntity"
+      ],
+      "parent_class_ids": [
+        "DialecticalEntity"
+      ],
+      "depth": 2
+    },
+    "TherapeuticEntity": {
+      "class_id": "TherapeuticEntity",
+      "canonical_class_id": "TherapeuticEntity",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticEntity",
+      "label": "治疗实体",
+      "definitions": [
+        "用于表示新安医学古籍医案中与治疗相关的知识实体，包括治则和治法等概念，用于组织医案中的治疗相关知识信息。"
+      ],
+      "direct_superclasses": [],
+      "hierarchy_path": [
+        "owl:Thing",
+        "TherapeuticEntity"
+      ],
+      "ancestor_classes": [
+        "owl:Thing"
+      ],
+      "parent_class_ids": [
+        "owl:Thing"
+      ],
+      "depth": 1
+    },
+    "TherapeuticMethod": {
+      "class_id": "TherapeuticMethod",
+      "canonical_class_id": "TherapeuticMethod",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticMethod",
+      "label": "治法",
+      "definitions": [
+        "用于表示新安医学古籍医案中依据疾病、症状及原始医案信息归纳形成的具体治疗方法概念，用于组织医案中的治法知识信息。"
+      ],
+      "direct_superclasses": [
+        "治疗实体 [TherapeuticEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "TherapeuticEntity",
+        "TherapeuticMethod"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "TherapeuticEntity"
+      ],
+      "parent_class_ids": [
+        "TherapeuticEntity"
+      ],
+      "depth": 2
+    },
+    "TherapeuticPrinciple": {
+      "class_id": "TherapeuticPrinciple",
+      "canonical_class_id": "TherapeuticPrinciple",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TherapeuticPrinciple",
+      "label": "治则",
+      "definitions": [
+        "用于表示新安医学古籍医案中依据疾病、症状及原始医案信息归纳形成的治疗原则概念，用于组织医案中的治则知识信息。"
+      ],
+      "direct_superclasses": [
+        "治疗实体 [TherapeuticEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "TherapeuticEntity",
+        "TherapeuticPrinciple"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "TherapeuticEntity"
+      ],
+      "parent_class_ids": [
+        "TherapeuticEntity"
+      ],
+      "depth": 2
+    },
+    "TongueManifestation": {
+      "class_id": "TongueManifestation",
+      "canonical_class_id": "TongueManifestation",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#TongueManifestation",
+      "label": "舌象",
+      "definitions": [
+        "用于表示新安医学古籍医案中记录的舌象表现实体。"
+      ],
+      "direct_superclasses": [
+        "临床实体 [ClinicalEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "ClinicalEntity",
+        "TongueManifestation"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "ClinicalEntity"
+      ],
+      "parent_class_ids": [
+        "ClinicalEntity"
+      ],
+      "depth": 2
+    },
+    "XinAnMedicalCase": {
+      "class_id": "XinAnMedicalCase",
+      "canonical_class_id": "XinAnMedicalCase",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnMedicalCase",
+      "label": "新安医学古籍医案",
+      "definitions": [
+        "用于表示新安医学古籍中的医案实体，是XAMCO本体中的核心知识组织对象，用于关联医家、医籍、疾病、症状、证候、治则治法及处方等领域知识。"
+      ],
+      "direct_superclasses": [
+        "医案实体 [MedicalCaseEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "MedicalCaseEntity",
+        "XinAnMedicalCase"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "MedicalCaseEntity"
+      ],
+      "parent_class_ids": [
+        "MedicalCaseEntity"
+      ],
+      "depth": 2
+    },
+    "XinAnPhysician": {
+      "class_id": "XinAnPhysician",
+      "canonical_class_id": "XinAnPhysician",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnPhysician",
+      "label": "新安医家",
+      "definitions": [
+        "用于表示新安医学古籍医案中的医家人物实体。"
+      ],
+      "direct_superclasses": [
+        "人物实体 [PersonEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "PersonEntity",
+        "XinAnPhysician"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "PersonEntity"
+      ],
+      "parent_class_ids": [
+        "PersonEntity"
+      ],
+      "depth": 2
+    },
+    "XinAnSourceBook": {
+      "class_id": "XinAnSourceBook",
+      "canonical_class_id": "XinAnSourceBook",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#XinAnSourceBook",
+      "label": "医籍出处",
+      "definitions": [
+        "表示新安医学古籍医案来源的文献实体，用于描述医案所属的医籍文献信息，如《临证指南医案》等。"
+      ],
+      "direct_superclasses": [
+        "文献实体 [BibliographicEntity]"
+      ],
+      "hierarchy_path": [
+        "owl:Thing",
+        "BibliographicEntity",
+        "XinAnSourceBook"
+      ],
+      "ancestor_classes": [
+        "owl:Thing",
+        "BibliographicEntity"
+      ],
+      "parent_class_ids": [
+        "BibliographicEntity"
+      ],
+      "depth": 2
+    }
+  },
+  "object_properties": {
+    "hasAssociatedSourceBook": {
+      "relation_id": "hasAssociatedSourceBook",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasAssociatedSourceBook",
+      "label": "相关医籍",
+      "definitions": [
+        "用于表示新安医学相关医家与其相关医籍文献之间的关联关系，用于描述医家与医学文献来源之间的关联信息。"
+      ],
+      "domain": [
+        "新安医家 [XinAnPhysician]"
+      ],
+      "range": [
+        "医籍出处 [XinAnSourceBook]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasDisease": {
+      "relation_id": "hasDisease",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasDisease",
+      "label": "对应疾病",
+      "definitions": [
+        "用于表示新安医学古籍医案与所对应疾病概念之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "疾病 [Disease]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasEtiologyPathogenesis": {
+      "relation_id": "hasEtiologyPathogenesis",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasEtiologyPathogenesis",
+      "label": "病因病机",
+      "definitions": [
+        "用于表示新安医学古籍医案与其中记录的病因病机信息之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "病因病机 [EtiologyPathogenesis]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasHerbComponent": {
+      "relation_id": "hasHerbComponent",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasHerbComponent",
+      "label": "组成药物",
+      "definitions": [
+        "用于表示处方与其所包含药物之间的组成关系。"
+      ],
+      "domain": [
+        "处方 [Prescription]"
+      ],
+      "range": [
+        "药物 [Herb]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasPhysician": {
+      "relation_id": "hasPhysician",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPhysician",
+      "label": "所属医家",
+      "definitions": [
+        "用于表示新安医学古籍医案与相关医家之间的所属关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "新安医家 [XinAnPhysician]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasPrescription": {
+      "relation_id": "hasPrescription",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPrescription",
+      "label": "处方",
+      "definitions": [
+        "用于表示新安医学古籍医案与其中记录的处方之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "处方 [Prescription]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasPulseManifestation": {
+      "relation_id": "hasPulseManifestation",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasPulseManifestation",
+      "label": "脉象表现",
+      "definitions": [
+        "用于表示新安医学古籍医案与相关脉象表现之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "脉象 [PulseManifestation]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasSourceBook": {
+      "relation_id": "hasSourceBook",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSourceBook",
+      "label": "医籍出处",
+      "definitions": [
+        "用于表示新安医学古籍医案与其医籍出处之间的关联关系，用于描述医案所属的医籍文献信息。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "医籍出处 [XinAnSourceBook]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasSymptom": {
+      "relation_id": "hasSymptom",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSymptom",
+      "label": "症状表现",
+      "definitions": [
+        "用于表示新安医学古籍医案与患者症状表现之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "症状 [Symptom]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasSyndrome": {
+      "relation_id": "hasSyndrome",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasSyndrome",
+      "label": "对应证候",
+      "definitions": [
+        "用于表示新安医学古籍医案与其所记录或归纳的证候概念之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "证候 [Syndrome]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasTherapeuticMethod": {
+      "relation_id": "hasTherapeuticMethod",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticMethod",
+      "label": "治法",
+      "definitions": [
+        "用于表示新安医学古籍医案与依据疾病、症状及原始医案信息归纳形成的治法概念之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "治法 [TherapeuticMethod]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasTherapeuticPrinciple": {
+      "relation_id": "hasTherapeuticPrinciple",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTherapeuticPrinciple",
+      "label": "治则",
+      "definitions": [
+        "用于表示新安医学古籍医案与依据疾病、症状及原始医案信息归纳形成的治则概念之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "治则 [TherapeuticPrinciple]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    },
+    "hasTongueManifestation": {
+      "relation_id": "hasTongueManifestation",
+      "iri": "http://www.semanticweb.org/24134/ontologies/2026/7/XAMCO#hasTongueManifestation",
+      "label": "舌象表现",
+      "definitions": [
+        "用于表示新安医学古籍医案与相关舌象表现之间的关联关系。"
+      ],
+      "domain": [
+        "新安医学古籍医案 [XinAnMedicalCase]"
+      ],
+      "range": [
+        "舌象 [TongueManifestation]"
+      ],
+      "explicit_domain_count": 1,
+      "explicit_range_count": 1,
+      "domain_range_status": "EXPLICIT_DOMAIN_AND_RANGE"
+    }
+  },
+  "schema_prompt_text": "XAMCO 医学领域本体 Schema（由 XAMCO_complete_v2.owl 实际读取并核验）\n基本规则：子类继承全部祖先类；Herb 与 Prescription 是独立的 owl:Thing 直接子类，不属于 ClinicalEntity/TherapeuticEntity。\n抽取实体时尽量标注文本支持的最具体 XAMCO 类型；不得把仅属同一父类的兄弟类型互换。\n关系 Schema 只允许规定范围内的谓词；Schema 合法不代表该事实一定被原文支持。\n\n[完整类层级 / Class hierarchy]\nowl:Thing\n  └─ BibliographicEntity\n    └─ XinAnSourceBook\n  └─ ClinicalEntity\n    └─ Disease\n      └─ LungDisease\n        └─ AsthmaDisease\n        └─ Cough\n        └─ LungAbscess\n        └─ LungDistension\n        └─ LungHeatDisease\n        └─ LungImpediment\n        └─ LungWilting\n      └─ SpleenDisease\n        └─ CerealConsumptiveDisease\n        └─ Epigastralgia\n        └─ FoodDamageDisease\n        └─ HungerHernia\n    └─ PulseManifestation\n    └─ Symptom\n    └─ TongueManifestation\n  └─ DialecticalEntity\n    └─ EtiologyPathogenesis\n    └─ Syndrome\n  └─ Herb\n  └─ MedicalCaseEntity\n    └─ XinAnMedicalCase\n  └─ PersonEntity\n    └─ XinAnPhysician\n  └─ Prescription\n  └─ TherapeuticEntity\n    └─ TherapeuticMethod\n    └─ TherapeuticPrinciple\n\n[类定义及路径 / Class descriptions]\n- BibliographicEntity；路径=owl:Thing > BibliographicEntity；定义=用于表示与新安医学古籍医案相关的文献资源知识实体。\n- XinAnSourceBook；路径=owl:Thing > BibliographicEntity > XinAnSourceBook；定义=表示新安医学古籍医案来源的文献实体，用于描述医案所属的医籍文献信息，如《临证指南医案》等。\n- ClinicalEntity；路径=owl:Thing > ClinicalEntity；定义=用于表示新安医学古籍医案中与临床表现及疾病相关的知识实体，包括疾病、症状、舌象和脉象等概念。\n- Disease；路径=owl:Thing > ClinicalEntity > Disease；定义=用于表示新安医学古籍医案中记录的疾病相关概念，用于组织医案中的疾病知识信息。\n- LungDisease；路径=owl:Thing > ClinicalEntity > Disease > LungDisease；定义=用于表示新安医学古籍医案中属于肺系疾病范畴的疾病分类概念，用于组织肺系相关疾病知识。\n- AsthmaDisease；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > AsthmaDisease；定义=参考GB/T 16751.1-2023相关术语，哮喘为肺系疾病相关概念。因先天不足，或久病肺、脾、肾三脏虚损，致使宿痰留伏体内，或由外邪引动，痰阻气道所致。临床以发作性咳喘、气促，胸廓胀满，端坐呼吸，喉中哮鸣有声，甚则喘息不得平卧等为特征的肺系病。\n- Cough；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > Cough；定义=参考GB/T 16751.1-2023相关术语，咳嗽为肺系相关临床概念。临床以从肺经喉发出“咳、咳”有声为特征的临床表现。多因六淫外邪袭肺，或有害气体刺激，痰饮停肺，气阴亏虚等致使肺失清肃，肺气上逆所致。常见于外感病、肺系病，以及其他脏腑疾病影响到肺的疾病。\n- LungAbscess；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > LungAbscess；定义=参考GB/T 16751.1-2023相关术语，肺痈为肺系疾病相关概念。因热毒壅肺，使肺叶生疮，血败肉腐，形成痈脓所致。临床以骤然发热，咳嗽，胸痛，咯腥臭脓血痰等为特征的急性肺系病。\n- LungDistension；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > LungDistension；定义=参考GB/T 16751.1-2023相关术语，肺胀为肺系疾病相关概念。因肺咳、哮病久治不愈，肺气壅滞，久胀不敛，肺叶充胸胀廓所致。临床以胸廓膨胀，憋闷喘息，咳嗽、痰多，动辄气促，面色晦暗，唇舌紫绀，甚或喘脱，咯血，神昏等为特征的慢性肺系病。\n- LungHeatDisease；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > LungHeatDisease；定义=参考GB/T 16751.1-2023相关术语，肺瘅为肺系疾病相关概念。因邪热入肺，或脏腑瘅热及肺，痰热壅肺，肺失清肃所致。临床以咳嗽，痰黄而稠，或痰中夹血，口渴，可伴见潮热、寒热，胸胁肋痛，大便秘结，小便黄等为特征的肺系病。\n- LungImpediment；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > LungImpediment；定义=参考GB/T 16751.1-2023相关术语，肺痹为肺系疾病相关概念。因风寒痰湿等邪蕴肺，或肺胀、肺痿等久病伤肺，肺中虚冷，痰瘀互结，痹阻肺络所致。临床以喘促憋闷，胸膈胀满，动辄尤甚，干咳、少痰，痰白泡沫，面色黯黑，口唇紫绀，可伴见呕吐，胸高、胁胀，甚则呼吸困难，浮肿，心悸等为特征的持续进行性肺系病。\n- LungWilting；路径=owl:Thing > ClinicalEntity > Disease > LungDisease > LungWilting；定义=参考GB/T 16751.1-2023相关术语，肺痿为肺系疾病相关概念。因咳喘日久不愈，肺气受损，津液耗伤，使肺叶枯萎或痿弱不用所致。临床以气短，咯吐浊唾涎沫等为特征的慢性肺系病。\n- SpleenDisease；路径=owl:Thing > ClinicalEntity > Disease > SpleenDisease；定义=用于表示新安医学古籍医案中属于脾系疾病范畴的疾病分类概念，用于组织脾系相关疾病知识。\n- CerealConsumptiveDisease；路径=owl:Thing > ClinicalEntity > Disease > SpleenDisease > CerealConsumptiveDisease；定义=参考GB/T 16751.1-2023相关术语，谷劳为脾系疾病相关概念。因脾胃虚弱，谷气不能传化所致。临床以食后困倦，饱食则欲卧，肢体重着，或伴见腹满、善饥、不食等为特征的脾系病。\n- Epigastralgia；路径=owl:Thing > ClinicalEntity > Disease > SpleenDisease > Epigastralgia；定义=参考GB/T 16751.1-2023相关术语，胃痛为脾胃相关临床概念。临床以自觉剑突下的上腹部疼痛，或切按则痛等为特征的临床表现。多因寒热侵扰，或饮食失调，阴阳气血不足，气滞血瘀等，使胃失和降所致。常见于胃部病变及肠、胰、胆、肝、脾的病变，亦可见于厥心痛等。\n- FoodDamageDisease；路径=owl:Thing > ClinicalEntity > Disease > SpleenDisease > FoodDamageDisease；定义=参考GB/T 16751.1-2023相关术语，伤食为脾系疾病相关概念。因暴饮暴食，损伤脾胃，或因宿食未化，感受风寒，食积胃肠，运化不及所致。临床以恶心、厌食，嗳腐吐馊，脘痞、腹胀等为特征的急性脾系病。\n- HungerHernia；路径=owl:Thing > ClinicalEntity > Disease > SpleenDisease > HungerHernia；定义=参考GB/T 16751.1-2023相关术语，饥疝为脾系疾病相关概念。因禀赋阳虚，或过食寒凉生冷，寒气客于足阳明、手少阴之络所致。临床以食后即饥，饥则胃痛，得食或温稍缓等为特征的脾系病。\n- PulseManifestation；路径=owl:Thing > ClinicalEntity > PulseManifestation；定义=用于表示新安医学古籍医案中记录的脉象表现实体。\n- Symptom；路径=owl:Thing > ClinicalEntity > Symptom；定义=用于表示新安医学古籍医案中患者所表现出的症状实体。\n- TongueManifestation；路径=owl:Thing > ClinicalEntity > TongueManifestation；定义=用于表示新安医学古籍医案中记录的舌象表现实体。\n- DialecticalEntity；路径=owl:Thing > DialecticalEntity；定义=用于表示新安医学古籍医案中与辨证分析相关的知识实体，包括证候和病因病机等概念，用于组织医案中的辨证知识信息。\n- EtiologyPathogenesis；路径=owl:Thing > DialecticalEntity > EtiologyPathogenesis；定义=用于表示新安医学古籍医案中与辨证分析相关的病因病机知识实体，描述疾病发生发展过程中相关病因因素及病理变化机制，用于组织医案中的病因病机信息。\n- Syndrome；路径=owl:Thing > DialecticalEntity > Syndrome；定义=用于表示新安医学古籍医案中根据症状、舌象、脉象及相关辨证信息归纳形成的证候概念，用于组织医案中的辨证结果信息。\n- Herb；路径=owl:Thing > Herb；定义=用于表示新安医学古籍医案处方中所包含的药物实体，用于组织医案中的药物组成信息。\n- MedicalCaseEntity；路径=owl:Thing > MedicalCaseEntity；定义=用于表示医学案例相关的知识实体，是XAMCO本体中用于组织医案信息的基础概念类。\n- XinAnMedicalCase；路径=owl:Thing > MedicalCaseEntity > XinAnMedicalCase；定义=用于表示新安医学古籍中的医案实体，是XAMCO本体中的核心知识组织对象，用于关联医家、医籍、疾病、症状、证候、治则治法及处方等领域知识。\n- PersonEntity；路径=owl:Thing > PersonEntity；定义=用于表示新安医学古籍医案相关人物信息的基础知识实体。\n- XinAnPhysician；路径=owl:Thing > PersonEntity > XinAnPhysician；定义=用于表示新安医学古籍医案中的医家人物实体。\n- Prescription；路径=owl:Thing > Prescription；定义=用于表示新安医学古籍医案中记录的处方实体，用于组织医案中的处方信息。\n- TherapeuticEntity；路径=owl:Thing > TherapeuticEntity；定义=用于表示新安医学古籍医案中与治疗相关的知识实体，包括治则和治法等概念，用于组织医案中的治疗相关知识信息。\n- TherapeuticMethod；路径=owl:Thing > TherapeuticEntity > TherapeuticMethod；定义=用于表示新安医学古籍医案中依据疾病、症状及原始医案信息归纳形成的具体治疗方法概念，用于组织医案中的治法知识信息。\n- TherapeuticPrinciple；路径=owl:Thing > TherapeuticEntity > TherapeuticPrinciple；定义=用于表示新安医学古籍医案中依据疾病、症状及原始医案信息归纳形成的治疗原则概念，用于组织医案中的治则知识信息。\n\n[对象属性 / ObjectProperties]\n- hasAssociatedSourceBook（相关医籍）：Domain=新安医家 [XinAnPhysician]；Range=医籍出处 [XinAnSourceBook]；定义=用于表示新安医学相关医家与其相关医籍文献之间的关联关系，用于描述医家与医学文献来源之间的关联信息。\n- hasDisease（对应疾病）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=疾病 [Disease]；定义=用于表示新安医学古籍医案与所对应疾病概念之间的关联关系。\n- hasEtiologyPathogenesis（病因病机）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=病因病机 [EtiologyPathogenesis]；定义=用于表示新安医学古籍医案与其中记录的病因病机信息之间的关联关系。\n- hasHerbComponent（组成药物）：Domain=处方 [Prescription]；Range=药物 [Herb]；定义=用于表示处方与其所包含药物之间的组成关系。\n- hasPhysician（所属医家）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=新安医家 [XinAnPhysician]；定义=用于表示新安医学古籍医案与相关医家之间的所属关系。\n- hasPrescription（处方）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=处方 [Prescription]；定义=用于表示新安医学古籍医案与其中记录的处方之间的关联关系。\n- hasPulseManifestation（脉象表现）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=脉象 [PulseManifestation]；定义=用于表示新安医学古籍医案与相关脉象表现之间的关联关系。\n- hasSourceBook（医籍出处）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=医籍出处 [XinAnSourceBook]；定义=用于表示新安医学古籍医案与其医籍出处之间的关联关系，用于描述医案所属的医籍文献信息。\n- hasSymptom（症状表现）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=症状 [Symptom]；定义=用于表示新安医学古籍医案与患者症状表现之间的关联关系。\n- hasSyndrome（对应证候）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=证候 [Syndrome]；定义=用于表示新安医学古籍医案与其所记录或归纳的证候概念之间的关联关系。\n- hasTherapeuticMethod（治法）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=治法 [TherapeuticMethod]；定义=用于表示新安医学古籍医案与依据疾病、症状及原始医案信息归纳形成的治法概念之间的关联关系。\n- hasTherapeuticPrinciple（治则）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=治则 [TherapeuticPrinciple]；定义=用于表示新安医学古籍医案与依据疾病、症状及原始医案信息归纳形成的治则概念之间的关联关系。\n- hasTongueManifestation（舌象表现）：Domain=新安医学古籍医案 [XinAnMedicalCase]；Range=舌象 [TongueManifestation]；定义=用于表示新安医学古籍医案与相关舌象表现之间的关联关系。",
+  "method_note": "命名类层级按实际 OWL subClassOf 读取，不根据清单顺序推断父子关系；类集合需与用户清单匹配，Herb/Prescription 须为独立顶层类。对象属性、定义域、值域及注释从 OWL 读取；未声明的 Domain/Range 不根据实例标签推断。"
+}

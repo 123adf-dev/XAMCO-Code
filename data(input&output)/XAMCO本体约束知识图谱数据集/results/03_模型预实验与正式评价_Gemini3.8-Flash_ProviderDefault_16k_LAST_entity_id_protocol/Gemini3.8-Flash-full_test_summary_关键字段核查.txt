@@ -1,0 +1,179 @@
+full_test_summary.json 关键字段核查
+扫描目录：H:\LAB\out-data\03_模型预实验与正式评价_Gemini3.8-Flash_ProviderDefault_16k_LAST_entity_id_protocol
+找到文件数：1
+================================================================================
+
+################################################################################
+文件：H:\LAB\out-data\03_模型预实验与正式评价_Gemini3.8-Flash_ProviderDefault_16k_LAST_entity_id_protocol\04_评价报告\full_test_summary.json
+################################################################################
+<根节点> [对象；字段数=17；字段=['pipeline_version', 'created_at', 'split', 'model', 'model_label', 'thinking_mode', 'reasoning_kwargs', 'temperature', 'max_completion_tokens', 'experiment_root', 'pilot_gate_pass', 'pilot_gate_detail', 'condition_comparison', 'paired_test_differences', 'conditions', 'interpretation', 'gold_limitation']]
+pipeline_version = "xamco_oskcg_v4_experiment_pipeline_v3_provider_default_16k_last"
+created_at = "2026-10-14T07:26:34+08:00"
+split = "test"
+model = "gemini-3.8-flash"
+model_label = "Gemini3.8-Flash"
+thinking_mode = "provider_default"
+reasoning_kwargs [对象；字段数=0；字段=[]]
+temperature = 0
+max_completion_tokens = 32768
+experiment_root = "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_Gemini3.8-Flash_ProviderDefault_16k_LAST_entity_id_protocol"
+pilot_gate_pass = null
+pilot_gate_detail = null
+condition_comparison [对象；字段数=4；字段=['typed_triple_micro_PRIMARY', 'fact_triple_micro_SECONDARY', 'entity_micro', 'schema_type_pattern_alignment_rate_case_macro_mean']]
+condition_comparison.typed_triple_micro_PRIMARY [对象；字段数=3；字段=['C0_VOCABULARY', 'C1_FLAT_SCHEMA', 'C2_HIERARCHICAL_SCHEMA']]
+condition_comparison.typed_triple_micro_PRIMARY.C1_FLAT_SCHEMA = 0.573746
+condition_comparison.typed_triple_micro_PRIMARY.C2_HIERARCHICAL_SCHEMA = 0.613264
+condition_comparison.fact_triple_micro_SECONDARY [对象；字段数=3；字段=['C0_VOCABULARY', 'C1_FLAT_SCHEMA', 'C2_HIERARCHICAL_SCHEMA']]
+condition_comparison.fact_triple_micro_SECONDARY.C1_FLAT_SCHEMA = 0.626106
+condition_comparison.fact_triple_micro_SECONDARY.C2_HIERARCHICAL_SCHEMA = 0.660209
+condition_comparison.entity_micro [对象；字段数=3；字段=['C0_VOCABULARY', 'C1_FLAT_SCHEMA', 'C2_HIERARCHICAL_SCHEMA']]
+condition_comparison.entity_micro.C1_FLAT_SCHEMA = 0.682546
+condition_comparison.entity_micro.C2_HIERARCHICAL_SCHEMA = 0.69562
+condition_comparison.schema_type_pattern_alignment_rate_case_macro_mean [对象；字段数=3；字段=['C0_VOCABULARY', 'C1_FLAT_SCHEMA', 'C2_HIERARCHICAL_SCHEMA']]
+condition_comparison.schema_type_pattern_alignment_rate_case_macro_mean.C1_FLAT_SCHEMA = 0.932134
+condition_comparison.schema_type_pattern_alignment_rate_case_macro_mean.C2_HIERARCHICAL_SCHEMA = 0.94035
+paired_test_differences [对象；字段数=3；字段=['C1_FLAT_SCHEMA_minus_C0_VOCABULARY_typed_f1', 'C2_HIERARCHICAL_SCHEMA_minus_C0_VOCABULARY_typed_f1', 'C2_HIERARCHICAL_SCHEMA_minus_C1_FLAT_SCHEMA_typed_f1']]
+paired_test_differences.C1_FLAT_SCHEMA_minus_C0_VOCABULARY_typed_f1 [对象；字段数=6；字段=['paired_case_count', 'mean_difference', 'cases_positive', 'cases_zero', 'cases_negative', 'note']]
+paired_test_differences.C1_FLAT_SCHEMA_minus_C0_VOCABULARY_typed_f1.paired_case_count = 63
+paired_test_differences.C1_FLAT_SCHEMA_minus_C0_VOCABULARY_typed_f1.cases_positive = 23
+paired_test_differences.C1_FLAT_SCHEMA_minus_C0_VOCABULARY_typed_f1.cases_zero = 14
+paired_test_differences.C1_FLAT_SCHEMA_minus_C0_VOCABULARY_typed_f1.cases_negative = 26
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C0_VOCABULARY_typed_f1 [对象；字段数=6；字段=['paired_case_count', 'mean_difference', 'cases_positive', 'cases_zero', 'cases_negative', 'note']]
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C0_VOCABULARY_typed_f1.paired_case_count = 63
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C0_VOCABULARY_typed_f1.cases_positive = 26
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C0_VOCABULARY_typed_f1.cases_zero = 19
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C0_VOCABULARY_typed_f1.cases_negative = 18
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C1_FLAT_SCHEMA_typed_f1 [对象；字段数=6；字段=['paired_case_count', 'mean_difference', 'cases_positive', 'cases_zero', 'cases_negative', 'note']]
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C1_FLAT_SCHEMA_typed_f1.paired_case_count = 63
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C1_FLAT_SCHEMA_typed_f1.cases_positive = 28
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C1_FLAT_SCHEMA_typed_f1.cases_zero = 13
+paired_test_differences.C2_HIERARCHICAL_SCHEMA_minus_C1_FLAT_SCHEMA_typed_f1.cases_negative = 22
+conditions [对象；字段数=3；字段=['C0_VOCABULARY', 'C1_FLAT_SCHEMA', 'C2_HIERARCHICAL_SCHEMA']]
+conditions.C0_VOCABULARY [对象；字段数=24；字段=['condition', 'condition_label', 'evaluated_case_count', 'api_success_n', 'strict_format_valid_n', 'strict_format_valid_rate', 'parseable_json_n', 'parseable_json_rate', 'graph_shape_valid_n', 'graph_shape_valid_rate', 'entity_reference_integrity_valid_n', 'entity_reference_integrity_rate', 'finish_reason_length_n', 'strict_format_failure_n', 'entity_micro', 'typed_triple_micro_PRIMARY', 'fact_triple_micro_SECONDARY', 'relation_macro_f1', 'a1_reference_coverage', 'a2_reference_coverage', 'schema_metrics_case_macro_mean', 'per_relation', 'per_case', 'metric_interpretation']]
+conditions.C0_VOCABULARY.condition = "C0_VOCABULARY"
+conditions.C0_VOCABULARY.condition_label = "C0_规范词表基线"
+conditions.C0_VOCABULARY.evaluated_case_count = 63
+conditions.C0_VOCABULARY.api_success_n = 63
+conditions.C0_VOCABULARY.strict_format_valid_n = 63
+conditions.C0_VOCABULARY.strict_format_valid_rate = 1.0
+conditions.C0_VOCABULARY.parseable_json_n = 63
+conditions.C0_VOCABULARY.parseable_json_rate = 1.0
+conditions.C0_VOCABULARY.graph_shape_valid_n = 63
+conditions.C0_VOCABULARY.graph_shape_valid_rate = 1.0
+conditions.C0_VOCABULARY.entity_reference_integrity_valid_n = 63
+conditions.C0_VOCABULARY.entity_reference_integrity_rate = 1.0
+conditions.C0_VOCABULARY.finish_reason_length_n = 0
+conditions.C0_VOCABULARY.strict_format_failure_n = 0
+conditions.C0_VOCABULARY.entity_micro.precision = 0.727636
+conditions.C0_VOCABULARY.entity_micro.recall = 0.634401
+conditions.C0_VOCABULARY.entity_micro.f1 = 0.677827
+conditions.C0_VOCABULARY.typed_triple_micro_PRIMARY.precision = 0.662431
+conditions.C0_VOCABULARY.typed_triple_micro_PRIMARY.recall = 0.577963
+conditions.C0_VOCABULARY.typed_triple_micro_PRIMARY.f1 = 0.617321
+conditions.C0_VOCABULARY.fact_triple_micro_SECONDARY.precision = 0.716442
+conditions.C0_VOCABULARY.fact_triple_micro_SECONDARY.recall = 0.625087
+conditions.C0_VOCABULARY.fact_triple_micro_SECONDARY.f1 = 0.667654
+conditions.C0_VOCABULARY.relation_macro_f1 = 0.437819
+conditions.C0_VOCABULARY.a1_reference_coverage.gold_typed_triple_count = 1161
+conditions.C0_VOCABULARY.a1_reference_coverage.matched_count = 834
+conditions.C0_VOCABULARY.a1_reference_coverage.coverage_recall = 0.718346
+conditions.C0_VOCABULARY.a2_reference_coverage.gold_typed_triple_count = 282
+conditions.C0_VOCABULARY.a2_reference_coverage.matched_count = 0
+conditions.C0_VOCABULARY.a2_reference_coverage.coverage_recall = 0.0
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.pred_entity_type_class_id_valid_rate_case_macro_mean = 0.999582
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.entity_exact_type_accuracy_on_name_aligned_entities_case_macro_mean = 0.916907
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.entity_hierarchy_compatibility_on_name_aligned_entities_case_macro_mean = 0.916907
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.target_relation_scope_rate_case_macro_mean = 1.0
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.owl_object_property_legal_rate_case_macro_mean = 1.0
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.schema_type_pattern_alignment_rate_case_macro_mean = 0.932214
+conditions.C0_VOCABULARY.schema_metrics_case_macro_mean.explicit_domain_range_violation_rate_case_macro_mean = 0.006087
+conditions.C0_VOCABULARY.per_relation = <已略过明细；容器长度=12>
+conditions.C0_VOCABULARY.per_case = <已略过明细；容器长度=63>
+conditions.C0_VOCABULARY.metric_interpretation.entity = "精确 (name,type) 集合匹配；排除合成根节点。不进行未经核验的同义词归并。"
+conditions.C0_VOCABULARY.metric_interpretation.schema_pattern = "主语类型-关系-宾语类型是否属于 V4 固定 Gold 中的 12 种类型模式。"
+conditions.C1_FLAT_SCHEMA [对象；字段数=24；字段=['condition', 'condition_label', 'evaluated_case_count', 'api_success_n', 'strict_format_valid_n', 'strict_format_valid_rate', 'parseable_json_n', 'parseable_json_rate', 'graph_shape_valid_n', 'graph_shape_valid_rate', 'entity_reference_integrity_valid_n', 'entity_reference_integrity_rate', 'finish_reason_length_n', 'strict_format_failure_n', 'entity_micro', 'typed_triple_micro_PRIMARY', 'fact_triple_micro_SECONDARY', 'relation_macro_f1', 'a1_reference_coverage', 'a2_reference_coverage', 'schema_metrics_case_macro_mean', 'per_relation', 'per_case', 'metric_interpretation']]
+conditions.C1_FLAT_SCHEMA.condition = "C1_FLAT_SCHEMA"
+conditions.C1_FLAT_SCHEMA.condition_label = "C1_平铺Schema"
+conditions.C1_FLAT_SCHEMA.evaluated_case_count = 63
+conditions.C1_FLAT_SCHEMA.api_success_n = 63
+conditions.C1_FLAT_SCHEMA.strict_format_valid_n = 63
+conditions.C1_FLAT_SCHEMA.strict_format_valid_rate = 1.0
+conditions.C1_FLAT_SCHEMA.parseable_json_n = 63
+conditions.C1_FLAT_SCHEMA.parseable_json_rate = 1.0
+conditions.C1_FLAT_SCHEMA.graph_shape_valid_n = 63
+conditions.C1_FLAT_SCHEMA.graph_shape_valid_rate = 1.0
+conditions.C1_FLAT_SCHEMA.entity_reference_integrity_valid_n = 63
+conditions.C1_FLAT_SCHEMA.entity_reference_integrity_rate = 1.0
+conditions.C1_FLAT_SCHEMA.finish_reason_length_n = 0
+conditions.C1_FLAT_SCHEMA.strict_format_failure_n = 0
+conditions.C1_FLAT_SCHEMA.entity_micro.precision = 0.733014
+conditions.C1_FLAT_SCHEMA.entity_micro.recall = 0.638579
+conditions.C1_FLAT_SCHEMA.entity_micro.f1 = 0.682546
+conditions.C1_FLAT_SCHEMA.typed_triple_micro_PRIMARY.precision = 0.613081
+conditions.C1_FLAT_SCHEMA.typed_triple_micro_PRIMARY.recall = 0.539155
+conditions.C1_FLAT_SCHEMA.typed_triple_micro_PRIMARY.f1 = 0.573746
+conditions.C1_FLAT_SCHEMA.fact_triple_micro_SECONDARY.precision = 0.669031
+conditions.C1_FLAT_SCHEMA.fact_triple_micro_SECONDARY.recall = 0.588358
+conditions.C1_FLAT_SCHEMA.fact_triple_micro_SECONDARY.f1 = 0.626106
+conditions.C1_FLAT_SCHEMA.relation_macro_f1 = 0.443798
+conditions.C1_FLAT_SCHEMA.a1_reference_coverage.gold_typed_triple_count = 1161
+conditions.C1_FLAT_SCHEMA.a1_reference_coverage.matched_count = 777
+conditions.C1_FLAT_SCHEMA.a1_reference_coverage.coverage_recall = 0.669251
+conditions.C1_FLAT_SCHEMA.a2_reference_coverage.gold_typed_triple_count = 282
+conditions.C1_FLAT_SCHEMA.a2_reference_coverage.matched_count = 1
+conditions.C1_FLAT_SCHEMA.a2_reference_coverage.coverage_recall = 0.003546
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.pred_entity_type_class_id_valid_rate_case_macro_mean = 1.0
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.entity_exact_type_accuracy_on_name_aligned_entities_case_macro_mean = 0.915299
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.entity_hierarchy_compatibility_on_name_aligned_entities_case_macro_mean = 0.915299
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.target_relation_scope_rate_case_macro_mean = 1.0
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.owl_object_property_legal_rate_case_macro_mean = 1.0
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.schema_type_pattern_alignment_rate_case_macro_mean = 0.932134
+conditions.C1_FLAT_SCHEMA.schema_metrics_case_macro_mean.explicit_domain_range_violation_rate_case_macro_mean = 0.007799
+conditions.C1_FLAT_SCHEMA.per_relation = <已略过明细；容器长度=12>
+conditions.C1_FLAT_SCHEMA.per_case = <已略过明细；容器长度=63>
+conditions.C1_FLAT_SCHEMA.metric_interpretation.entity = "精确 (name,type) 集合匹配；排除合成根节点。不进行未经核验的同义词归并。"
+conditions.C1_FLAT_SCHEMA.metric_interpretation.schema_pattern = "主语类型-关系-宾语类型是否属于 V4 固定 Gold 中的 12 种类型模式。"
+conditions.C2_HIERARCHICAL_SCHEMA [对象；字段数=24；字段=['condition', 'condition_label', 'evaluated_case_count', 'api_success_n', 'strict_format_valid_n', 'strict_format_valid_rate', 'parseable_json_n', 'parseable_json_rate', 'graph_shape_valid_n', 'graph_shape_valid_rate', 'entity_reference_integrity_valid_n', 'entity_reference_integrity_rate', 'finish_reason_length_n', 'strict_format_failure_n', 'entity_micro', 'typed_triple_micro_PRIMARY', 'fact_triple_micro_SECONDARY', 'relation_macro_f1', 'a1_reference_coverage', 'a2_reference_coverage', 'schema_metrics_case_macro_mean', 'per_relation', 'per_case', 'metric_interpretation']]
+conditions.C2_HIERARCHICAL_SCHEMA.condition = "C2_HIERARCHICAL_SCHEMA"
+conditions.C2_HIERARCHICAL_SCHEMA.condition_label = "C2_层级Schema"
+conditions.C2_HIERARCHICAL_SCHEMA.evaluated_case_count = 63
+conditions.C2_HIERARCHICAL_SCHEMA.api_success_n = 63
+conditions.C2_HIERARCHICAL_SCHEMA.strict_format_valid_n = 63
+conditions.C2_HIERARCHICAL_SCHEMA.strict_format_valid_rate = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.parseable_json_n = 63
+conditions.C2_HIERARCHICAL_SCHEMA.parseable_json_rate = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.graph_shape_valid_n = 63
+conditions.C2_HIERARCHICAL_SCHEMA.graph_shape_valid_rate = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.entity_reference_integrity_valid_n = 63
+conditions.C2_HIERARCHICAL_SCHEMA.entity_reference_integrity_rate = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.finish_reason_length_n = 0
+conditions.C2_HIERARCHICAL_SCHEMA.strict_format_failure_n = 0
+conditions.C2_HIERARCHICAL_SCHEMA.entity_micro.precision = 0.752227
+conditions.C2_HIERARCHICAL_SCHEMA.entity_micro.recall = 0.646936
+conditions.C2_HIERARCHICAL_SCHEMA.entity_micro.f1 = 0.69562
+conditions.C2_HIERARCHICAL_SCHEMA.typed_triple_micro_PRIMARY.precision = 0.663175
+conditions.C2_HIERARCHICAL_SCHEMA.typed_triple_micro_PRIMARY.recall = 0.57034
+conditions.C2_HIERARCHICAL_SCHEMA.typed_triple_micro_PRIMARY.f1 = 0.613264
+conditions.C2_HIERARCHICAL_SCHEMA.fact_triple_micro_SECONDARY.precision = 0.71394
+conditions.C2_HIERARCHICAL_SCHEMA.fact_triple_micro_SECONDARY.recall = 0.613999
+conditions.C2_HIERARCHICAL_SCHEMA.fact_triple_micro_SECONDARY.f1 = 0.660209
+conditions.C2_HIERARCHICAL_SCHEMA.relation_macro_f1 = 0.463535
+conditions.C2_HIERARCHICAL_SCHEMA.a1_reference_coverage.gold_typed_triple_count = 1161
+conditions.C2_HIERARCHICAL_SCHEMA.a1_reference_coverage.matched_count = 823
+conditions.C2_HIERARCHICAL_SCHEMA.a1_reference_coverage.coverage_recall = 0.708872
+conditions.C2_HIERARCHICAL_SCHEMA.a2_reference_coverage.gold_typed_triple_count = 282
+conditions.C2_HIERARCHICAL_SCHEMA.a2_reference_coverage.matched_count = 0
+conditions.C2_HIERARCHICAL_SCHEMA.a2_reference_coverage.coverage_recall = 0.0
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.pred_entity_type_class_id_valid_rate_case_macro_mean = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.entity_exact_type_accuracy_on_name_aligned_entities_case_macro_mean = 0.921647
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.entity_hierarchy_compatibility_on_name_aligned_entities_case_macro_mean = 0.921647
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.target_relation_scope_rate_case_macro_mean = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.owl_object_property_legal_rate_case_macro_mean = 1.0
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.schema_type_pattern_alignment_rate_case_macro_mean = 0.94035
+conditions.C2_HIERARCHICAL_SCHEMA.schema_metrics_case_macro_mean.explicit_domain_range_violation_rate_case_macro_mean = 0.0
+conditions.C2_HIERARCHICAL_SCHEMA.per_relation = <已略过明细；容器长度=12>
+conditions.C2_HIERARCHICAL_SCHEMA.per_case = <已略过明细；容器长度=63>
+conditions.C2_HIERARCHICAL_SCHEMA.metric_interpretation.entity = "精确 (name,type) 集合匹配；排除合成根节点。不进行未经核验的同义词归并。"
+conditions.C2_HIERARCHICAL_SCHEMA.metric_interpretation.schema_pattern = "主语类型-关系-宾语类型是否属于 V4 固定 Gold 中的 12 种类型模式。"
+interpretation = "正式 Test 63 例；报告模型与版本固定的结构化自动参考图谱的一致性及 XAMCO Schema 合规性。"
+gold_limitation = "Gold 来源为固定 XAMCO V2 OWL/V5 ABox；自动证据层级不是人工语义验证。A1/A2 只报告参考覆盖率，完整 Gold F1 解释为结构化参考图谱一致性。"

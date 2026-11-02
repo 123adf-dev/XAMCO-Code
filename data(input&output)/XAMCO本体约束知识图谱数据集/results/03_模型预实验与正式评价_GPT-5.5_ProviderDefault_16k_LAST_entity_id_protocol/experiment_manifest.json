@@ -1,0 +1,80 @@
+{
+  "pipeline_version": "xamco_oskcg_v4_experiment_pipeline_v3_provider_default_16k_last",
+  "created_at": "2026-10-13T12:04:05+08:00",
+  "experiment_root": "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol",
+  "v4_run_dir": "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建",
+  "model": "gpt-5.5",
+  "model_label": "GPT-5.5",
+  "base_url": "https://ai.amaxsmp.com/v1",
+  "thinking_mode": "provider_default",
+  "reasoning_kwargs": {},
+  "temperature": 0,
+  "max_completion_tokens": 16384,
+  "target_relation_count": 12,
+  "target_relations": [
+    "hasDisease",
+    "hasEtiologyPathogenesis",
+    "hasHerbComponent",
+    "hasPhysician",
+    "hasPrescription",
+    "hasPulseManifestation",
+    "hasSourceBook",
+    "hasSymptom",
+    "hasSyndrome",
+    "hasTherapeuticMethod",
+    "hasTherapeuticPrinciple",
+    "hasTongueManifestation"
+  ],
+  "conditions": {
+    "C0_VOCABULARY": "只提供 32 个规范类 ID 和 12 个目标关系 ID，不提供类定义/层级/Domain-Range。",
+    "C1_FLAT_SCHEMA": "提供平铺类标识/定义及 12 个目标关系的显式 Domain/Range，不提供父子层级。",
+    "C2_HIERARCHICAL_SCHEMA": "提供实际 OWL 类层级、类路径/定义及同一组 12 个目标关系约束。"
+  },
+  "output_protocol": {
+    "entities": [
+      {
+        "id": "unique local entity ID",
+        "name": "entity name",
+        "type": "canonical XAMCO class ID"
+      }
+    ],
+    "triples": [
+      {
+        "subject_id": "existing entity ID",
+        "predicate": "one of the 12 target relations",
+        "object_id": "existing entity ID"
+      }
+    ],
+    "synthetic_root": {
+      "id": "case_root",
+      "name": "CASE_ROOT",
+      "type": "XinAnMedicalCase"
+    },
+    "root_evaluation": "Gold 的 XinAnMedicalCase 节点映射到合成根节点；该根节点不计入实体名称 F1。"
+  },
+  "source_file_sha256": {
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建/01_XAMCO_Schema/XAMCO_v2_ontology_schema.json": "f77192a643627e31549d5ebeb3a5a617e8a7611f5a2046a2fad64b1cac6a448b",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建/00_构建审计报告.json": "76065b2e8c3861c71e1fd9445ff361ce8dd111d6aba2a68071cd80d0edeecafd",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建/04_模型输入_无Gold/validation_model_input.jsonl": "fa661c8e7a20869144ad8702fd2d0fc81d91962db040e4791bcb7e4a5da02bff",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建/04_模型输入_无Gold/test_model_input.jsonl": "dda7c39e60a9854dc13d9eaa512c8a234ff17709449774b2bf0e4037a24d7074",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建/05_Gold评分密钥_不得提交模型/validation_auto_reference_gold.jsonl": "f35482dd81f86130849beae6c642f1c5332d84ab77fdacfedce1cbbf24484c73",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/01_自动Gold首次构建/05_Gold评分密钥_不得提交模型/test_auto_reference_gold.jsonl": "f61cd0175e16a5d4437ad8d67295596d5d07a36dbdc4d6cc31a3d87f924feeb0"
+  },
+  "prompt_file_sha256": {
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/validation_C0_VOCABULARY.jsonl": "ebcabc43f1bf53f61a4610e58d19580ccec97c2532c46bc053f7281194ff1e2e",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/validation_C1_FLAT_SCHEMA.jsonl": "5c7147e0542f6745c409837caa20a896846d3b1ed6ffa6cc6b756dc152a63e9b",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/validation_C2_HIERARCHICAL_SCHEMA.jsonl": "425696c59341c581228230745616185fce429a8073362e32bff4b57b8625ffac",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/test_C0_VOCABULARY.jsonl": "50c23c8961b6e37911044e7a7f784757bbb38180f06c6abc051806e8fddb0d3c",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/test_C1_FLAT_SCHEMA.jsonl": "d37d114baec22316a6804ab726128351931c9f978ea219128d8bec559e1dd51a",
+    "/home/tengzhaohang/HQD/out_data/out(build_data)/XAMCO_Instruction_Dataset/003_XAMCO本体Schema约束知识图谱构建基准_V4_自动Gold/03_模型预实验与正式评价_GPT-5.5_ProviderDefault_16k_LAST_entity_id_protocol/01_冻结模型输入/test_C2_HIERARCHICAL_SCHEMA.jsonl": "5a21d6ca36780441a027112a2a5c1418b14137dd82a5accd6c18bd7e59927466"
+  },
+  "validation_cases": 31,
+  "test_cases": 63,
+  "validation_canary_ids": [
+    "XAMCO-KG-4-4-7a",
+    "XAMCO-KG-4-1-395a",
+    "XAMCO-KG-4-1-358a"
+  ],
+  "gold_note": "A1/A2 是自动证据分层，不等同人工语义验证；完整参考指标解释为与固定 OWL/V5 ABox 结构化参考图谱的一致性。",
+  "scoring_note": "主要事实指标为类型化三元组 Micro-F1；普通三元组 Micro-F1、实体 F1、关系 Macro-F1 与 Schema 指标为配套结果。"
+}

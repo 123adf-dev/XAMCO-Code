@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+
+# Large model files: upload separately through GitHub Releases
+/model/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Gold evaluation keys
+**/06_Gold评分密钥不得提交模型/
+
+# Logs
+*.log

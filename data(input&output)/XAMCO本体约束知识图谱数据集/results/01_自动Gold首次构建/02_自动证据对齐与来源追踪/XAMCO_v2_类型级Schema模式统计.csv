@@ -1,0 +1,13 @@
+﻿subject_type,subject_type_path,relation,object_type,object_type_path,reference_triple_count
+Prescription,owl:Thing > Prescription,hasHerbComponent,Herb,owl:Thing > Herb,3248
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasDisease,Disease,owl:Thing > ClinicalEntity > Disease,312
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasEtiologyPathogenesis,EtiologyPathogenesis,owl:Thing > DialecticalEntity > EtiologyPathogenesis,692
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasPhysician,XinAnPhysician,owl:Thing > PersonEntity > XinAnPhysician,312
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasPrescription,Prescription,owl:Thing > Prescription,358
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasPulseManifestation,PulseManifestation,owl:Thing > ClinicalEntity > PulseManifestation,125
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasSourceBook,XinAnSourceBook,owl:Thing > BibliographicEntity > XinAnSourceBook,312
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasSymptom,Symptom,owl:Thing > ClinicalEntity > Symptom,951
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasSyndrome,Syndrome,owl:Thing > DialecticalEntity > Syndrome,364
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasTherapeuticMethod,TherapeuticMethod,owl:Thing > TherapeuticEntity > TherapeuticMethod,349
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasTherapeuticPrinciple,TherapeuticPrinciple,owl:Thing > TherapeuticEntity > TherapeuticPrinciple,254
+XinAnMedicalCase,owl:Thing > MedicalCaseEntity > XinAnMedicalCase,hasTongueManifestation,TongueManifestation,owl:Thing > ClinicalEntity > TongueManifestation,48

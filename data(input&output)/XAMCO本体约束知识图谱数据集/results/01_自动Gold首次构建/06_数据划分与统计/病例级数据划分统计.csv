@@ -1,0 +1,4 @@
+﻿split,case_count,reference_triple_count,unique_relations_covered
+train,218,5104,12
+validation,31,778,12
+test,63,1443,12
