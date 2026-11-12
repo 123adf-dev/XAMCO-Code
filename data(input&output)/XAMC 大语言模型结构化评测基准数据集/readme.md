@@ -12,10 +12,10 @@
 
 为保证数据链路的可追溯性，公开的数据文件保留了实验代码阶段使用的原始任务标识。阅读论文及使用本数据集时，请参考以下映射关系：
 
-| 原始任务标识 (数据文件) | 论文任务编号 (正文) | 任务名称 (Task Name) |
-| --- | --- | --- |
+| 原始任务标识 (数据文件) | 论文任务编号 (正文) | 任务名称 (Task Name)                             |
+| --- | --- |----------------------------------------------|
 | `task2` | **Task1** | 临床表现信息抽取 (Clinical Manifestation Extraction) |
-| `task3` | **Task2** | 疾病识别 (Disease Recognition) |
+| `task3` | **Task2** | 疾病识别 (Disease Identification)                |
 | `task8` | **Task3** | 医案溯源识别 (Medical Case Provenance Recognition) |
 
 ## 3. 目录结构与文件说明 (Directory Structure and File Details)

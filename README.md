@@ -119,7 +119,7 @@ XAMCO Code/
 
 ### 3.3 XAMC-SLEB：大语言模型结构化评测基准数据集
 
-**XAMC 大语言模型结构化评测基准数据集（XAMC Structured LLM Evaluation Benchmark Dataset，XAMC-SLEB）** 是基于 312 则新安医学古籍医案结构化数据构建的大语言模型评测基准数据集，用于评价大语言模型在新安医学古籍医案相关结构化任务中的表现。数据集包含三个评价任务：
+**XAMC 大语言模型结构化评测基准数据集（XAMC Structured LLM Evaluation Benchmark Dataset，XAMC-SLEB）** 是基于312则新安医学古籍医案结构化数据构建的大语言模型评测基准数据集，用于评价大语言模型在新安医学古籍医案相关结构化任务中的表现。数据集包含三个评价任务：
 
 1. 临床表现信息抽取（Clinical Manifestation Information Extraction）；
 2. 疾病识别（Disease Identification）；
@@ -129,15 +129,15 @@ XAMCO Code/
 
 `build_data/XAMCO_Instruction_Dataset/`
 
-该目录包含基础 Instruction 数据集构建、数据结构检查、任务数量统计、输入输出泄漏检查、模型输入与 Schema 预检查、正式模型推理、结果整理及语义相似度评价等脚本。该目录名称沿用项目开发阶段的原始命名，实际对应 XAMC-SLEB 的构建与评价程序。
+该目录包含基础Instruction数据集构建、数据结构检查、任务数量统计、输入输出泄漏检查、模型输入与Schema预检查、正式模型推理、结果整理及语义相似度评价等脚本。该目录名称沿用项目开发阶段的原始命名，实际对应XAMC-SLEB的构建与评价程序。
 
 对应的数据及模型实验结果存储于：
 
 `data(input&output)/XAMC 大语言模型结构化评测基准数据集/`
 
-该目录存放 XAMC-SLEB 的数据文件，包括数据随机与格式准备文件、基础 Instruction 数据集、模型输入输出结果、结果汇总及数据质量检查结果。其中，`results/` 下的 `001_构建基础Instruction数据集/` 和 `001_基础Instruction数据集检查/` 分别存储基础 Instruction 数据集构建结果和数据质量检查结果。
+该目录存放XAMC-SLEB的数据文件，包括数据随机与格式准备文件、基础Instruction数据集、模型输入输出结果、结果汇总及数据质量检查结果。其中，`results/`下的`001_构建基础Instruction数据集/`和`001_基础Instruction数据集检查/`分别存储基础Instruction数据集构建结果和数据质量检查结果。
 
-正式评价涉及 GPT-5.5、Qwen3.8-Max、DeepSeek-V4-Pro 和 Gemini 3.8 Flash。具体数据文件说明见该数据目录下的 `readme.md`。
+正式评价涉及GPT-5.5、Qwen3.8-Max、DeepSeek-V4-Pro和Gemini 3.8 Flash。具体数据文件说明、原始任务标识与论文任务编号的对应关系及任务定义见该数据目录下的`readme.md`。
 
 ### 3.4 XAMCO-SCKG：本体模式约束知识图谱构建数据集
 
