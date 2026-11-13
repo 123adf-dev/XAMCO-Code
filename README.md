@@ -224,7 +224,9 @@ conda activate HD
 **代码名称：** XAMCO Code  
 **代码版本：** 1.0  
 **配套数据集：** XAMCO Dataset v1.0  
-**数据集 DOI：** https://doi.org/10.6084/m9.figshare.34867071
+**数据集 DOI：** [https://doi.org/10.6084/m9.figshare.34867071](https://doi.org/10.6084/m9.figshare.34867071)  
+**领域本体：** Xin'an Medical Case Ontology (XAMCO)  
+**本体访问链接：** [NCBO BioPortal - XAMCO](https://bioportal.bioontology.org/ontologies/XAMCO)
 
 使用本仓库及配套数据集开展研究时，请引用相应的数据集及研究论文。
 
