@@ -225,7 +225,7 @@ conda activate HD
 **代码版本：** 1.0  
 **配套数据集：** XAMCO Dataset v1.0  
 **数据集 DOI：** [https://doi.org/10.6084/m9.figshare.34867071](https://doi.org/10.6084/m9.figshare.34867071)  
-**私密链接**：   https://figshare.com/s/9ab77fe76d58f6cee4fb  **（仅供评审使用，正式发布后请使用 DOI 链接）**
+**私密链接**：   https://figshare.com/s/9ab77fe76d58f6cee4fb  （仅供评审使用，正式发布后请使用 DOI 链接）
 **领域本体：** Xin'an Medical Case Ontology (XAMCO)  
 **本体访问链接：** [NCBO BioPortal - XAMCO](https://bioportal.bioontology.org/ontologies/XAMCO)
 
